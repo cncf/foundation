@@ -23,16 +23,17 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           gh pr comment "$PR_NUMBER" --repo "$REPO" --body "$(cat <<'EOF'
-          👋 Thanks for the PR! `project-maintainers-.project.csv` in this repo is **auto-generated** every day from each project's `.project/maintainers.yaml` file. Any direct edits here would be overwritten on the next sync, so this PR is being closed automatically.
+          👋 Thanks for the PR! `project-maintainers-.project.csv` in this repo is a **combined generated file** refreshed every day from maintainer-manager's `.project` data and the legacy `project-maintainers.csv`. Any direct edits here would be overwritten on the next sync, so this PR is being closed automatically.
 
           **To update maintainer information for your project:**
 
-          1. Edit `maintainers.yaml` in **your project's own `.project` repository** and open a PR there. For a multi-project repository, edit the file in the relevant project directory.
-          2. Once merged, the change flows into this file on the next daily sync.
+          1. For `.project` projects, edit `maintainers.yaml` in **your project's own `.project` repository** and open a PR there. For a multi-project repository, edit the file in the relevant project directory.
+          2. For legacy projects, update `project-maintainers.csv` through its review process.
+          3. Once merged, the change flows into this combined file on the next daily sync.
 
           **Keep other records current:**
 
-          The generated list gets names and affiliations from each maintainer's LFID profile at <https://openprofile.dev>. Keep affiliation details in the project's public maintainer or governance documentation current too. These records are separate from `.project/maintainers.yaml`.
+          Names and affiliations for `.project` records come from each maintainer's LFID profile at <https://openprofile.dev>. Legacy records instead use the name and company in `project-maintainers.csv`; updating an LFID profile alone does not change those displayed fields. Keep affiliation details in the project's public maintainer or governance documentation current too.
 
           Access to CNCF Service Desk and project maintainer mailing lists is controlled through the maintainer's GitHub handle in the project's `maintainers.yaml` and their LFID profile information. Keep the linked GitHub handle and primary email address current in the profile.
 
