@@ -28,6 +28,80 @@ jobs:
             "/repos/cncf/maintainer-manager/contents/maintainers/project-maintainers-.project.csv?ref=main" \
             > project-maintainers-.project.csv
 
+      - name: Append legacy maintainer records
+        run: |
+          python3 - <<'PY'
+          import csv
+          from pathlib import Path
+
+          output_path = Path("project-maintainers-.project.csv")
+          legacy_path = Path("project-maintainers.csv")
+          output_columns = [
+              "Lifecycle", "Project", "Maintainer Name", "Company",
+              "GitHub Name", "maintainers.yaml", "Mailing List",
+          ]
+          legacy_columns = [
+              "Lifecycle", "Project", "Maintainer Name", "Company",
+              "Github Name", "OWNERS/MAINTAINERS",
+          ]
+
+          with output_path.open(newline="", encoding="utf-8") as source:
+              output_reader = csv.DictReader(source)
+              if output_reader.fieldnames != output_columns:
+                  raise SystemExit(
+                      f"Unexpected generated CSV header: {output_reader.fieldnames!r}"
+                  )
+              output_rows = list(output_reader)
+
+          with legacy_path.open(newline="", encoding="utf-8") as source:
+              legacy_reader = csv.DictReader(source)
+              if (
+                  not legacy_reader.fieldnames
+                  or legacy_reader.fieldnames[0].strip().casefold() not in ("", "lifecycle")
+              ):
+                  raise SystemExit(
+                      f"Unexpected legacy CSV lifecycle header: {legacy_reader.fieldnames!r}"
+                  )
+              # The legacy CSV has lifecycle values in its first column but a blank header cell.
+              legacy_reader.fieldnames[0] = "Lifecycle"
+              if legacy_reader.fieldnames != legacy_columns:
+                  raise SystemExit(
+                      f"Unexpected legacy CSV header: {legacy_reader.fieldnames!r}"
+                  )
+              legacy_rows = list(legacy_reader)
+
+          output_projects = {
+              row["Project"].strip().casefold()
+              for row in output_rows
+              if row.get("Project", "").strip()
+          }
+          legacy_projects = {
+              row["Project"].strip().casefold()
+              for row in legacy_rows
+              if row.get("Project", "").strip()
+          }
+          overlap = sorted(output_projects & legacy_projects)
+          if overlap:
+              raise SystemExit(
+                  "Projects appear in both maintainer sources: " + ", ".join(overlap)
+              )
+
+          with output_path.open("w", newline="", encoding="utf-8") as destination:
+              writer = csv.DictWriter(destination, fieldnames=output_columns)
+              writer.writeheader()
+              writer.writerows(output_rows)
+              for row in legacy_rows:
+                  writer.writerow({
+                      "Lifecycle": row["Lifecycle"],
+                      "Project": row["Project"],
+                      "Maintainer Name": row["Maintainer Name"],
+                      "Company": row["Company"],
+                      "GitHub Name": row["Github Name"],
+                      "maintainers.yaml": row["OWNERS/MAINTAINERS"],
+                      "Mailing List": "",
+                  })
+          PY
+
       - name: Create or update PR
         id: cpr
         uses: peter-evans/create-pull-request@v6
@@ -38,9 +112,9 @@ jobs:
           commit-message: "chore: sync project-maintainers-.project.csv from maintainer-manager"
           title: "chore: sync project-maintainers-.project.csv from maintainer-manager"
           body: |
-            Automated daily sync of `project-maintainers-.project.csv`.
+            Automated daily sync of `project-maintainers-.project.csv`, combining the generated `.project` roster with converted legacy maintainer records.
 
-            This file is auto-generated from each project's `.project/maintainers.yaml`. Do not edit it by hand.
+            `.project` records come from maintainer-manager; legacy records are converted from `project-maintainers.csv`. Do not edit the combined output by hand.
           add-paths: |
             project-maintainers-.project.csv
           delete-branch: true

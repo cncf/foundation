@@ -29,7 +29,7 @@ A lot of project, TAG, and TOC-related content is in the TOC [repo](https://gith
 
 CNCF project maintainers are recorded in two files:
 
-- [`project-maintainers-.project.csv`](project-maintainers-.project.csv) — the generated active roster for projects using `.project`. To change the roster, update `maintainers.yaml` in the project's own `.project` repository and follow its documented review process. Single-project repositories keep the file at the root; multi-project repositories use `org.yaml` and a project directory. **Do not edit this generated CSV directly.**
+- [`project-maintainers-.project.csv`](project-maintainers-.project.csv) — the generated display roster combining projects using `.project` with converted records from the legacy maintainer list. `.project` records come from `maintainers.yaml` in each project's own `.project` repository; legacy records are converted from `project-maintainers.csv`. Single-project repositories keep `maintainers.yaml` at the root; multi-project repositories use `org.yaml` and a project directory. **Do not edit this combined CSV directly.**
 - [`project-maintainers.csv`](project-maintainers.csv) — the legacy list for projects not yet using `.project`. Existing maintainers of those projects can update the list by pull request and should email cncf-maintainer-changes@cncf.io (or raise a Service Desk ticket) so CNCF mailing-list access can be updated.
 
 Access to the CNCF Service Desk and project maintainer mailing lists is controlled by the link between a maintainer's GitHub handle and their LFID, which can be updated at [openprofile.dev](https://openprofile.dev). The name and affiliation shown in this generated list are also taken from the LFID profile.
