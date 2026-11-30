@@ -33,7 +33,7 @@ jobs:
 
           **Keep other records current:**
 
-          The generated list gets names and affiliations from each maintainer's LFID profile at <https://openprofile.dev>. Keep affiliation details in the project's public maintainer or governance documentation current too. These records are separate from `.project/maintainers.yaml`.
+          Names and affiliations for `.project` records come from each maintainer's LFID profile at <https://openprofile.dev>. Legacy records instead use the name and company in `project-maintainers.csv`; updating an LFID profile alone does not change those displayed fields. Keep affiliation details in the project's public maintainer or governance documentation current too.
 
           Access to CNCF Service Desk and project maintainer mailing lists is controlled through the maintainer's GitHub handle in the project's `maintainers.yaml` and their LFID profile information. Keep the linked GitHub handle and primary email address current in the profile.
 
