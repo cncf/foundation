@@ -477,7 +477,7 @@ Graduated,Istio,Andrea Ma,IBM Watson Health,andream12345,https://github.com/isti
 ,,Mikhail Krinkin,Individual,krinkinmu,,
 ,,Mitch Connors,Microsoft,therealmitchconnors,,
 ,,,,mkralik3,,
-,,Onur Calik,Individual,calikonur,,
+,,Onur Calik,Ericsson,calikonur,,
 ,,Paul Merrison,Tetrate.io,pmerrison,,
 ,,Petr McAllister,"Solo.io, Inc.",PetrMc,,
 ,,,,psbrar99,,
@@ -792,7 +792,7 @@ Graduated,OpenTelemetry,,,aalexand,https://github.com/open-telemetry/.project/bl
 ,,Timo Teräs,Individual,fabled,,
 ,,Trask Stalnaker,Microsoft Corporation,trask,,
 ,,Trent Mick,Individual,trentm,,
-,,Tristan Sloughter,mydecisive.ai,tsloughter,,
+,,Tristan Sloughter,Serve Robotics,tsloughter,,
 ,,Tyler Benson,Mainwave,tylerbenson,,
 ,,Tyler Helmuth,"Raintank, Inc. – Grafana Labs",TylerHelmuth,,
 ,,Tyler Yahn,Splunk,MrAlias,,
@@ -1318,6 +1318,7 @@ Sandbox,Athenz,Abhijeet V,Capital One Financial Corporation,abvaidya,https://git
 ,,Sasidhar Palaka,Yahoo! Inc.,psasidhar,,
 Sandbox,Atlantis,Dylan Page,San Francisco Compute,GenPage,https://github.com/runatlantis/.project/blob/main/maintainers.yaml,cncf-atlantis-maintainers@lists.cncf.io
 ,,PePe Amengual,Individual,jamengual,,
+,,Ross Strickland,Individual,pseudomorph,,
 ,,Rui Chen,MeetUp,chenrui333,,
 Sandbox,Bank-Vaults,András Jáky,Outshift by Cisco,akijakya,https://github.com/bank-vaults/.project/blob/main/maintainers.yaml,cncf-bank-vaults-maintainers@lists.cncf.io
 ,,Bence Csáti,Individual,csatib02,,
@@ -1928,11 +1929,11 @@ Sandbox,Kubewarden,Alessio Biancalana,SUSE LLC,dottorblaster,https://github.com/
 ,,Fabrizio Sestito,Individual,fabriziosestito,,
 ,,Flavio Castelli,SUSE LLC,flavio,,
 ,,José Guilherme Vanz,SUSE LLC,jvanz,,
-,,Kyle Dong,Individual,kyledong-suse,,
 ,,Martin Kravec,SUSE LLC,kravciak,,
 ,,Olivier Vernin,SUSE Software Solutions Germany GmbH,olblak,,
 ,,Shang-Wen Wang,SUSE LLC,holyspectral,,
 ,,Víctor Cuadrado,SUSE Software Solutions Germany GmbH,viccuad,,
+,,Zhen Dong,Individual,kyledong-suse,,
 Sandbox,KUDO,Alena Varkočková,Individual,alenkacz,https://github.com/kudobuilder/.project/blob/main/maintainers.yaml,cncf-kudo-maintainers@lists.cncf.io
 ,,Jeff Mccormick,Individual,jmccormick2001,,
 ,,Kenneth Guy Sipe III,"D2iQ, Inc.",kensipe,,
