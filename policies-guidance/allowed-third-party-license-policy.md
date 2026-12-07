@@ -49,6 +49,7 @@ List.
 - BSD-2-Clause
 - BSD-2-Clause-FreeBSD
 - BSD-3-Clause
+- CDLA-Permissive-2.0
 - MIT
 - MIT-0
 - ISC
@@ -61,6 +62,7 @@ List.
 - SSLeay-standalone
 - UPL-1.0
 - X11
+- Unicode-3.0 (**Note:** Other Unicode licenses are not included)
 - Zlib
 - [Google patent license for Golang](https://golang.org/PATENTS)
 
