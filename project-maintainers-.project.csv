@@ -840,7 +840,6 @@ Graduated,Vitess,Arthur Schreiber,"PlanetScale, Inc.",arthurschreiber,https://gi
 ,,Matt Lord,"PlanetScale, Inc.",mattlord,,
 ,,Miguel Ángel Pastor Olivar,OSGi Alliance,migue,,
 ,,Mohamed Hamza,Individual,mhamza15,,
-,,Tim Vaillancourt,Individual,timvaillancourt,,
 Incubating,Artifact Hub,Cintia Sánchez García,Cloud Native Computing Foundation,cynthia-sg,https://github.com/artifacthub/.project/blob/main/maintainers.yaml,cncf-artifacthub-maintainers@lists.cncf.io
 ,,Matt Farina,SUSE LLC,mattfarina,,
 ,,Sergio Castaño Arteaga,Cloud Native Computing Foundation,tegioz,,
@@ -850,8 +849,6 @@ Incubating,Backstage,André Wanlin,Spotify AB,awanlin,https://github.com/backsta
 ,,Fredrik Adelöw,Spotify AB,freben,,
 ,,Patrik Oldsberg,Spotify AB,Rugvip,,
 Incubating,Chaos Mesh,CWen CWen,Individual,cwen0,https://github.com/chaos-mesh/.project/blob/main/maintainers.yaml,cncf-chaos-mesh-maintainers@lists.cncf.io
-,,Hao Weng,PingCAP,dcalvin,,
-,,Keao Yang,PingCAP,YangKeao,,
 ,,Yue Yang,Individual,g1eny0ung,,
 ,,Zhiqiang Zhou,Individual,STRRL,,
 Incubating,Cloud Custodian,AJ Kerrigan,Stacklet,ajkerrigan,https://github.com/cloud-custodian/.project/blob/main/maintainers.yaml,cncf-cloudcustodian-maintainers@lists.cncf.io
@@ -1305,6 +1302,7 @@ Sandbox,Armada,,,d80tb7,https://github.com/armadaproject/.project/blob/main/main
 ,,,,gabrielgalera,,
 ,,Geoffrey Wilson,gr-oss.io,suprjinx,,
 ,,,,JamesMurkin,,
+,,John Popplewell,Individual,j8169,,
 ,,Martynas Asipauskas,Individual,masipauskas,,
 ,,Maurice Yap,Individual,mauriceyap,,
 ,,Mustafa Ilyas,Individual,MustafaI,,
@@ -1338,6 +1336,7 @@ Sandbox,BFE,,,andyxmu,https://github.com/bfenetworks/.project/blob/main/maintain
 Sandbox,bootc,Chris Kyrouac,Red Hat LLC,ckyrouac,https://github.com/bootc-dev/.project/blob/main/maintainers.yaml,cncf-bootc-maintainers@lists.cncf.io
 ,,Colin Walters,Individual,cgwalters,,
 ,,Gursewak Mangat,Red Hat LLC,gursewak1997,,
+,,Harshwardhan Patil,Red Hat,HarshwardhanPatil07,,
 ,,Henry Wang,Individual,henrywang,,
 ,,John Eckersberg,Individual,jeckersb,,
 ,,Joseph Marrero Corchado,Red Hat LLC,jmarrero,,
@@ -1721,6 +1720,7 @@ Sandbox,kcp,Andy Anderson,Kubestellar,clubanderson,https://github.com/kcp-dev/.p
 ,,sttts Stefan Schimanski,NVIDIA,sttts,,
 Sandbox,Kepler,Angel Patricio Olivares Espinosa,Civir,angelOlivares,https://github.com/sustainable-computing-io/.project/blob/main/maintainers.yaml,cncf-kepler-maintainers@lists.cncf.io
 ,,Erwan Billard,SNCF,iacker,,
+,,Granite Tait,Individual,granman3,,
 ,,Himanshu Verma,Individual,bitflicker64,,
 ,,Julian Legler,Individual,JulianLegler,,
 ,,Laura Llinares,CERN,laurall974,,
@@ -1807,11 +1807,13 @@ Sandbox,Koordinator,[[unknown]] [[unknown]],Individual,j4ckstraw,https://github.
 ,,Siyu Wang,"ALIBABA.COM, INC.",FillZpp,,
 ,,,,songzh215,,
 ,,Zach Zhu,Individual,zqzten,,
-,,,,zwzhang0107,,
+,,Zuowei Zhang,Individual,zwzhang0107,,
 Sandbox,kpt,Ciaran Johnston,Individual,ciaranjohnston,https://github.com/kptdev/.project/blob/main/maintainers.yaml,cncf-kpt-maintainers@lists.cncf.io
+,,Fiachra Corcoran,Ericsson Software Technology,efiacor,,
 ,,Gergely Csatari,Nokia Corporation,CsatariGergely,,
 ,,Istvan Kispal,Nokia Corporation,kispaljr,,
 ,,Liam Fallon,Ericsson Software Technology,liamfallon,,
+,,László Mózes,Nokia Corporation,mozesl-nokia,,
 Sandbox,krkn,Darshan Jain,Red Hat,ddjain,https://github.com/krkn-chaos/.project/blob/main/maintainers.yaml,cncf-krkn-maintainers@lists.cncf.io
 ,,Naga Ravi Chaitanya Elluri,Red Hat LLC,chaitanyaenr,,
 ,,Paige Patton,Red Hat LLC,paigerube14,,
