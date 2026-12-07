@@ -1,10 +1,11 @@
-name: Guard project-maintainers-.project.csv
+name: Guard generated project maintainer roster
 
 on:
   pull_request_target:
     types: [opened, reopened, synchronize]
     paths:
       - "project-maintainers-.project.csv"
+      - "project-maintainers-.project.json"
 
 permissions:
   contents: read
@@ -23,13 +24,13 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           gh pr comment "$PR_NUMBER" --repo "$REPO" --body "$(cat <<'EOF'
-          👋 Thanks for the PR! `project-maintainers-.project.csv` in this repo is a **combined generated file** refreshed every day from maintainer-manager's `.project` data and the legacy `project-maintainers.csv`. Any direct edits here would be overwritten on the next sync, so this PR is being closed automatically.
+          👋 Thanks for the PR! `project-maintainers-.project.csv` and `project-maintainers-.project.json` in this repo are **combined generated files** refreshed every day from maintainer-manager's `.project` data and the legacy `project-maintainers.csv`. Any direct edits here would be overwritten on the next sync, so this PR is being closed automatically.
 
           **To update maintainer information for your project:**
 
           1. For `.project` projects, edit `maintainers.yaml` in **your project's own `.project` repository** and open a PR there. For a multi-project repository, edit the file in the relevant project directory.
           2. For legacy projects, update `project-maintainers.csv` through its review process.
-          3. Once merged, the change flows into this combined file on the next daily sync.
+          3. Once merged, the change flows into both combined files on the next daily sync.
 
           **Keep other records current:**
 
