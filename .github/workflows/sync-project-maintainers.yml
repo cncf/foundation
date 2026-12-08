@@ -113,6 +113,7 @@ jobs:
           from pathlib import Path
 
           csv_path = Path("project-maintainers-.project.csv")
+          legacy_path = Path("project-maintainers.csv")
           json_path = Path("project-maintainers-.project.json")
           project_fields = ("Lifecycle", "Project", "maintainers.yaml", "Mailing List")
           current_project = None
@@ -137,13 +138,27 @@ jobs:
                               row[field] = current_project[field]
                   rows.append(row)
 
+          with legacy_path.open(newline="", encoding="utf-8") as source:
+              legacy_count = sum(1 for _ in csv.DictReader(source))
+          if legacy_count > len(rows):
+              raise SystemExit("Legacy CSV has more records than the combined CSV")
+
+          # Legacy records are appended after the generated records.
+          if legacy_count:
+              legacy_lifecycle = ""
+              for row in rows[-legacy_count:]:
+                  if row["Lifecycle"].strip():
+                      legacy_lifecycle = row["Lifecycle"]
+                  elif legacy_lifecycle:
+                      row["Lifecycle"] = legacy_lifecycle
+
           with json_path.open("w", encoding="utf-8") as destination:
               json.dump(rows, destination, ensure_ascii=False, indent=2)
               destination.write("\n")
 
           with json_path.open(encoding="utf-8") as source:
               if json.load(source) != rows:
-                  raise SystemExit("Generated JSON does not match the combined CSV")
+                  raise SystemExit("Generated JSON does not match the converted records")
           PY
 
       - name: Create or update PR
