@@ -1,4 +1,4 @@
-name: Sync project-maintainers-.project.csv
+name: Sync project maintainer roster
 
 on:
   schedule:
@@ -70,6 +70,9 @@ jobs:
                   )
               legacy_rows = list(legacy_reader)
 
+          if legacy_rows and not (legacy_rows[0].get("Project") or "").strip():
+              raise SystemExit("First legacy maintainer record is missing a project")
+
           output_projects = {
               row["Project"].strip().casefold()
               for row in output_rows
@@ -102,6 +105,62 @@ jobs:
                   })
           PY
 
+      - name: Generate JSON from combined CSV
+        run: |
+          python3 - <<'PY'
+          import csv
+          import json
+          from pathlib import Path
+
+          csv_path = Path("project-maintainers-.project.csv")
+          legacy_path = Path("project-maintainers.csv")
+          json_path = Path("project-maintainers-.project.json")
+          project_fields = ("Lifecycle", "Project", "maintainers.yaml", "Mailing List")
+          current_project = None
+          rows = []
+
+          with csv_path.open(newline="", encoding="utf-8") as source:
+              reader = csv.DictReader(source)
+              if not reader.fieldnames or not set(project_fields).issubset(reader.fieldnames):
+                  raise SystemExit(f"Unexpected combined CSV header: {reader.fieldnames!r}")
+              for row in reader:
+                  if None in row or None in row.values():
+                      raise SystemExit(f"Malformed combined CSV at line {reader.line_num}")
+                  if row["Project"].strip():
+                      current_project = {field: row[field] for field in project_fields}
+                  elif current_project is None:
+                      raise SystemExit(f"Missing project at CSV line {reader.line_num}")
+                  else:
+                      for field in project_fields:
+                          if row[field].strip():
+                              current_project[field] = row[field]
+                          else:
+                              row[field] = current_project[field]
+                  rows.append(row)
+
+          with legacy_path.open(newline="", encoding="utf-8") as source:
+              legacy_count = sum(1 for _ in csv.DictReader(source))
+          if legacy_count > len(rows):
+              raise SystemExit("Legacy CSV has more records than the combined CSV")
+
+          # Legacy records are appended after the generated records.
+          if legacy_count:
+              legacy_lifecycle = ""
+              for row in rows[-legacy_count:]:
+                  if row["Lifecycle"].strip():
+                      legacy_lifecycle = row["Lifecycle"]
+                  elif legacy_lifecycle:
+                      row["Lifecycle"] = legacy_lifecycle
+
+          with json_path.open("w", encoding="utf-8") as destination:
+              json.dump(rows, destination, ensure_ascii=False, indent=2)
+              destination.write("\n")
+
+          with json_path.open(encoding="utf-8") as source:
+              if json.load(source) != rows:
+                  raise SystemExit("Generated JSON does not match the converted records")
+          PY
+
       - name: Create or update PR
         id: cpr
         uses: peter-evans/create-pull-request@v6
@@ -109,14 +168,15 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: bot/sync-project-maintainers
           base: main
-          commit-message: "chore: sync project-maintainers-.project.csv from maintainer-manager"
-          title: "chore: sync project-maintainers-.project.csv from maintainer-manager"
+          commit-message: "chore: sync project maintainer roster"
+          title: "chore: sync project maintainer roster"
           body: |
-            Automated daily sync of `project-maintainers-.project.csv`, combining the generated `.project` roster with converted legacy maintainer records.
+            Automated daily sync of `project-maintainers-.project.csv` and its machine-readable JSON file, combining the generated `.project` roster with converted legacy maintainer records.
 
-            `.project` records come from maintainer-manager; legacy records are converted from `project-maintainers.csv`. Do not edit the combined output by hand.
+            `.project` records come from maintainer-manager; legacy records are converted from `project-maintainers.csv`. Do not edit the combined outputs by hand.
           add-paths: |
             project-maintainers-.project.csv
+            project-maintainers-.project.json
           delete-branch: true
           signoff: true
 
