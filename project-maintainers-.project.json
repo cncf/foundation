@@ -39,7 +39,7 @@
     "Lifecycle": "Graduated",
     "Project": "Argo",
     "Maintainer Name": "Alexander Matyushentsev",
-    "Company": "Akuity, Inc.",
+    "Company": "Meta",
     "GitHub Name": "alexmt",
     "maintainers.yaml": "https://github.com/argoproj/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-argo-maintainers@lists.cncf.io"
@@ -7642,6 +7642,15 @@
   },
   {
     "Lifecycle": "Incubating",
+    "Project": "Backstage",
+    "Maintainer Name": "Paul Schultz",
+    "Company": "Individual",
+    "GitHub Name": "schultzp2020",
+    "maintainers.yaml": "https://github.com/backstage/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-backstage-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
     "Project": "Chaos Mesh",
     "Maintainer Name": "CWen CWen",
     "Company": "Individual",
@@ -14648,6 +14657,15 @@
     "Maintainer Name": "",
     "Company": "",
     "GitHub Name": "apedriza",
+    "maintainers.yaml": "https://github.com/k0sproject/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-k0s-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "k0s",
+    "Maintainer Name": "Bharath Nallapeta",
+    "Company": "Mirantis, Inc.",
+    "GitHub Name": "bnallapeta",
     "maintainers.yaml": "https://github.com/k0sproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-k0s-maintainers@lists.cncf.io"
   },
