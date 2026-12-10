@@ -5844,7 +5844,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Adriel Quinn Perkins",
-    "Company": "W.W. Grainger, Inc.",
+    "Company": "Liatrio",
     "GitHub Name": "adrielp",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -5906,8 +5906,8 @@
   {
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "Andrzej Stencel",
+    "Company": "Sumologic Technologies Private Limited",
     "GitHub Name": "andrzej-stencel",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -6123,7 +6123,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Christophe Kamphaus",
-    "Company": "Individual",
+    "Company": "jemmic sarl",
     "GitHub Name": "kamphaus",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -18302,6 +18302,15 @@
     "Maintainer Name": "Chenyu Zhang",
     "Company": "Ant Group",
     "GitHub Name": "chlins",
+    "maintainers.yaml": "https://github.com/modelpack/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-modelpack-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ModelPack",
+    "Maintainer Name": "Eric Curtin",
+    "Company": "Hewlett Packard Enterprise",
+    "GitHub Name": "ericcurtin",
     "maintainers.yaml": "https://github.com/modelpack/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-modelpack-maintainers@lists.cncf.io"
   },
