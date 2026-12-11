@@ -723,7 +723,7 @@
     "Lifecycle": "Graduated",
     "Project": "Cilium",
     "Maintainer Name": "Arthur Outhenin-Chalandre",
-    "Company": "Ledger",
+    "Company": "The European Organization for Nuclear Research",
     "GitHub Name": "MrFreezeex",
     "maintainers.yaml": "https://github.com/cilium/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-cilium-maintainers@lists.cncf.io"
@@ -975,7 +975,7 @@
     "Lifecycle": "Graduated",
     "Project": "Cilium",
     "Maintainer Name": "Marco Hofstetter",
-    "Company": "Isovalent Inc.",
+    "Company": "Bluewin",
     "GitHub Name": "mhofstetter",
     "maintainers.yaml": "https://github.com/cilium/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-cilium-maintainers@lists.cncf.io"
@@ -2765,8 +2765,8 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Dapr",
-    "Maintainer Name": "Samantha Kendziora",
-    "Company": "Diagrid",
+    "Maintainer Name": "",
+    "Company": "",
     "GitHub Name": "sicoyle",
     "maintainers.yaml": "https://github.com/dapr/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-dapr-maintainers@lists.cncf.io"
@@ -7194,7 +7194,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Vitor Vasconcellos",
-    "Company": "DoorDash, Inc.",
+    "Company": "Mercado Libre",
     "GitHub Name": "vitorvasc",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -9434,27 +9434,9 @@
   {
     "Lifecycle": "Incubating",
     "Project": "Metal³",
-    "Maintainer Name": "Bob Fournier",
-    "Company": "Red Hat LLC",
-    "GitHub Name": "bfournie",
-    "maintainers.yaml": "https://github.com/metal3-io/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-metal3-io-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Incubating",
-    "Project": "Metal³",
     "Maintainer Name": "Dmitry Tantsur",
     "Company": "Red Hat LLC",
     "GitHub Name": "dtantsur",
-    "maintainers.yaml": "https://github.com/metal3-io/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-metal3-io-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Incubating",
-    "Project": "Metal³",
-    "Maintainer Name": "Feruzjon Muyassarov",
-    "Company": "Individual",
-    "GitHub Name": "fmuyassarov",
     "maintainers.yaml": "https://github.com/metal3-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-metal3-io-maintainers@lists.cncf.io"
   },
@@ -13386,7 +13368,7 @@
     "Lifecycle": "Sandbox",
     "Project": "ContainerSSH",
     "Maintainer Name": "Alberto Pimpo",
-    "Company": "CERN",
+    "Company": "The European Organization for Nuclear Research",
     "GitHub Name": "AlbertoPimpo",
     "maintainers.yaml": "https://github.com/containerssh/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-containerSSH-maintainers@lists.cncf.io"
@@ -13404,7 +13386,7 @@
     "Lifecycle": "Sandbox",
     "Project": "ContainerSSH",
     "Maintainer Name": "Raulian-Ionut Chiorescu",
-    "Company": "CERN",
+    "Company": "The European Organization for Nuclear Research",
     "GitHub Name": "gigabyte132",
     "maintainers.yaml": "https://github.com/containerssh/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-containerSSH-maintainers@lists.cncf.io"
@@ -14015,10 +13997,172 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "gVisor",
+    "Maintainer Name": "[[unknown]] [[unknown]]",
+    "Company": "Individual",
+    "GitHub Name": "parth-opensrc",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
     "Maintainer Name": "",
     "Company": "",
-    "GitHub Name": "",
-    "maintainers.yaml": "https://github.com/google/.project/blob/main/maintainers.yaml",
+    "GitHub Name": "aaltinaydev",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "ayushr2",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "Caroline Zhu",
+    "Company": "Individual",
+    "GitHub Name": "carzh",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "Etienne Perot",
+    "Company": "Individual",
+    "GitHub Name": "etienneperot",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "Fabricio Voznika",
+    "Company": "Google LLC",
+    "GitHub Name": "fvoznika",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "Jing Chen",
+    "Company": "Individual",
+    "GitHub Name": "milantracy",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "kerumeto",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "konstantin-s-bogom",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "manninglucas",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "nixprime",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "nybidari",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "relkochta",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "rexren-gif",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "riverafernando",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "shailend-g",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "trantoji",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "xinzhong",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "gVisor",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "zkoopmans",
+    "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
   },
   {
@@ -14619,7 +14763,7 @@
     "Lifecycle": "Sandbox",
     "Project": "interLink",
     "Maintainer Name": "Diego Ciangottini",
-    "Company": "INFN",
+    "Company": "The European Organization for Nuclear Research",
     "GitHub Name": "dciangot",
     "maintainers.yaml": "https://github.com/interlink-hq/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-interlink-maintainers@lists.cncf.io"
@@ -15537,7 +15681,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Kepler",
     "Maintainer Name": "Laura Llinares",
-    "Company": "CERN",
+    "Company": "The European Organization for Nuclear Research",
     "GitHub Name": "laurall974",
     "maintainers.yaml": "https://github.com/sustainable-computing-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kepler-maintainers@lists.cncf.io"
@@ -16923,7 +17067,7 @@
     "Lifecycle": "Sandbox",
     "Project": "KubeArmor",
     "Maintainer Name": "Ankur Kothiwal",
-    "Company": "CERN",
+    "Company": "The European Organization for Nuclear Research",
     "GitHub Name": "Ankurk99",
     "maintainers.yaml": "https://github.com/kubearmor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-KubeArmor-maintainers@lists.cncf.io"
@@ -21441,7 +21585,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Telepresence",
     "Maintainer Name": "Breland Miley",
-    "Company": "OpenAI Inc.",
+    "Company": "OpenAI Inc",
     "GitHub Name": "breland-openai",
     "maintainers.yaml": "https://github.com/telepresenceio/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-telepresence-maintainers@lists.cncf.io"

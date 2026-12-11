@@ -79,7 +79,7 @@ Graduated,cert-manager,Adam Talbot,Venafi,ThatsMrTalbot,https://github.com/cert-
 Graduated,Cilium,Aditi Ghag,Individual,aditighag,https://github.com/cilium/.project/blob/main/maintainers.yaml,cncf-cilium-maintainers@lists.cncf.io
 ,,Alexandre Perrin,Individual,kaworu,,
 ,,André Martins,Isovalent Inc.,aanm,,
-,,Arthur Outhenin-Chalandre,Ledger,MrFreezeex,,
+,,Arthur Outhenin-Chalandre,The European Organization for Nuclear Research,MrFreezeex,,
 ,,Bill Mulligan,Isovalent Inc.,xmulligan,,
 ,,Casey Callendrello,Red Hat LLC,squeed,,
 ,,Chance Zibolski,"CoreOS, Inc.",chancez,,
@@ -107,7 +107,7 @@ Graduated,Cilium,Aditi Ghag,Individual,aditighag,https://github.com/cilium/.proj
 ,,Maciej Kwiek,Isovalent Inc.,nebril,,
 ,,Mahé Tardy,Isovalent Inc.,mtardy,,
 ,,Marcel Zięba,Google LLC,marseel,,
-,,Marco Hofstetter,Isovalent Inc.,mhofstetter,,
+,,Marco Hofstetter,Bluewin,mhofstetter,,
 ,,Marco Iorio,Isovalent,giorio94,,
 ,,Martynas Pumputis,Isovalent Inc.,brb,,
 ,,Michi Mutsuzaki,Individual,michi-covalent,,
@@ -306,7 +306,7 @@ Graduated,Dapr,Albert Callarisa,Diagrid,acroca,https://github.com/dapr/.project/
 ,,Paul Yuknewicz,Individual,paulyuk,,
 ,,,,philliphoff,,
 ,,Rob Landers,Individual,withinboredom,,
-,,Samantha Kendziora,Diagrid,sicoyle,,
+,,,,sicoyle,,
 ,,Siri Varma Vegiraju,Individual,siri-varma,,
 ,,Whit Waldo,Innovian,WhitWaldo,,
 ,,Yaron Schneider,Diagrid,yaron2,,
@@ -798,7 +798,7 @@ Graduated,OpenTelemetry,,,aalexand,https://github.com/open-telemetry/.project/bl
 ,,Tyler Yahn,Splunk,MrAlias,,
 ,,Utkarsh Umesan,Individual,utpilla,,
 ,,Virginia-Diana Todea,VictoriaMetrics,didiViking,,
-,,Vitor Vasconcellos,"DoorDash, Inc.",vitorvasc,,
+,,Vitor Vasconcellos,Mercado Libre,vitorvasc,,
 ,,Warre Pessers,Individual,wpessers,,
 ,,Wolfgang Therrien,Hound Technology Inc. dba Honeycomb,wolfgangcodes,,
 ,,Xabier Martinez Beneitez,Cabify,txabman42,,
@@ -1047,9 +1047,7 @@ Incubating,Longhorn,Chin-Ya Huang,SUSE LLC,c3y1huang,https://github.com/longhorn
 ,,Phan Le,SUSE LLC,PhanLe1010,,
 ,,Sheng Yang,SUSE LLC,yasker,,
 ,,Shuo Wu,SUSE LLC,shuo-wu,,
-Incubating,Metal³,Bob Fournier,Red Hat LLC,bfournie,https://github.com/metal3-io/.project/blob/main/maintainers.yaml,cncf-metal3-io-maintainers@lists.cncf.io
-,,Dmitry Tantsur,Red Hat LLC,dtantsur,,
-,,Feruzjon Muyassarov,Individual,fmuyassarov,,
+Incubating,Metal³,Dmitry Tantsur,Red Hat LLC,dtantsur,https://github.com/metal3-io/.project/blob/main/maintainers.yaml,cncf-metal3-io-maintainers@lists.cncf.io
 ,,Himanshu Roy,Individual,hroyrh,,
 ,,Honza Pokorný,Individual,honza,,
 ,,Iury Gregory,Individual,iurygregory,,
@@ -1486,9 +1484,9 @@ Sandbox,Connect RPC,Ajeet D'Souza,"Buf Technologies, Inc.",ajeetdsouza,https://g
 ,,Timo Stamm,"Buf Technologies, Inc.",timostamm,,
 ,,Yasushi Itoh,"MonotaRO Co., Ltd.",i2y,,
 Sandbox,container2wasm,Kohei Tokunaga,Individual,ktock,https://github.com/container2wasm/.project/blob/main/maintainers.yaml,cncf-container2wasm-maintainers@lists.cncf.io
-Sandbox,ContainerSSH,Alberto Pimpo,CERN,AlbertoPimpo,https://github.com/containerssh/.project/blob/main/maintainers.yaml,cncf-containerSSH-maintainers@lists.cncf.io
+Sandbox,ContainerSSH,Alberto Pimpo,The European Organization for Nuclear Research,AlbertoPimpo,https://github.com/containerssh/.project/blob/main/maintainers.yaml,cncf-containerSSH-maintainers@lists.cncf.io
 ,,Nikos Tsipinakis,CERN,tsipinakis,,
-,,Raulian-Ionut Chiorescu,CERN,gigabyte132,,
+,,Raulian-Ionut Chiorescu,The European Organization for Nuclear Research,gigabyte132,,
 Sandbox,Copa,Ashna Mehrotra,Individual,ashnamehrotra,https://github.com/project-copacetic/.project/blob/main/maintainers.yaml,cncf-copa-maintainers@lists.cncf.io
 ,,Jeremy Rickard,Microsoft Corporation,jeremyrickard,,
 ,,Omer Cohen,Individual,omercnet,,
@@ -1556,7 +1554,25 @@ Sandbox,External Secrets Operator,Alexander Chernov,Individual,alekc,https://git
 ,,Jean-Philippe Evrard,Roche,evrardj-roche,,
 ,,Lucas Severo Alves,External Secrets Inc,knelasevero,,
 ,,Moritz Johner,Back Office Technology Limited (Form3),moolen,,
-Sandbox,gVisor,,,,https://github.com/google/.project/blob/main/maintainers.yaml,cncf-gvisor-maintainers@lists.cncf.io
+Sandbox,gVisor,[[unknown]] [[unknown]],Individual,parth-opensrc,https://github.com/gvisor/.project/blob/main/maintainers.yaml,cncf-gvisor-maintainers@lists.cncf.io
+,,,,aaltinaydev,,
+,,,,ayushr2,,
+,,Caroline Zhu,Individual,carzh,,
+,,Etienne Perot,Individual,etienneperot,,
+,,Fabricio Voznika,Google LLC,fvoznika,,
+,,Jing Chen,Individual,milantracy,,
+,,,,kerumeto,,
+,,,,konstantin-s-bogom,,
+,,,,manninglucas,,
+,,,,nixprime,,
+,,,,nybidari,,
+,,,,relkochta,,
+,,,,rexren-gif,,
+,,,,riverafernando,,
+,,,,shailend-g,,
+,,,,trantoji,,
+,,,,xinzhong,,
+,,,,zkoopmans,,
 Sandbox,Headlamp,ashu ghildiyal,Microsoft Corporation,ashu8912,https://github.com/headlamp-k8s/.project/blob/main/maintainers.yaml,cncf-headlamp-maintainers@lists.cncf.io
 ,,Evangelos Skopelitis,Individual,skoeva,,
 ,,Joaquim Rocha,amutable,joaquimrocha,,
@@ -1623,7 +1639,7 @@ Sandbox,Inspektor Gadget,Alban Crequy,Individual,alban,https://github.com/inspek
 ,,Michael Friese,Individual,flyth,,
 ,,Qasim Sarfraz,Microsoft,mqasimsarfraz,,
 ,,Veaceslav Falico,Microsoft,vfalico,,
-Sandbox,interLink,Diego Ciangottini,INFN,dciangot,https://github.com/interlink-hq/.project/blob/main/maintainers.yaml,cncf-interlink-maintainers@lists.cncf.io
+Sandbox,interLink,Diego Ciangottini,The European Organization for Nuclear Research,dciangot,https://github.com/interlink-hq/.project/blob/main/maintainers.yaml,cncf-interlink-maintainers@lists.cncf.io
 ,,Giulio Giulio,Individual,bianco95,,
 ,,,,spigad,,
 Sandbox,k0s,Alexey Makhov,Individual,makhov,https://github.com/k0sproject/.project/blob/main/maintainers.yaml,cncf-k0s-maintainers@lists.cncf.io
@@ -1725,7 +1741,7 @@ Sandbox,Kepler,Angel Patricio Olivares Espinosa,Civir,angelOlivares,https://gith
 ,,Granite Tait,Individual,granman3,,
 ,,Himanshu Verma,Individual,bitflicker64,,
 ,,Julian Legler,Individual,JulianLegler,,
-,,Laura Llinares,CERN,laurall974,,
+,,Laura Llinares,The European Organization for Nuclear Research,laurall974,,
 ,,Leonor Oliveira,"Raintank, Inc. – Grafana Labs",leonorfmartins,,
 ,,Mary Hughes,Individual,marybaldwin,,
 ,,Niki Manoledaki,"Raintank, Inc. – Grafana Labs",nikimanoledaki,,
@@ -1879,7 +1895,7 @@ Sandbox,Kubean,,,0ekk,https://github.com/kubean-io/.project/blob/main/maintainer
 ,,xiao zhang,Individual,wawa0210,,
 ,,Yuanhang Pan,"DaoCloud Network Technology Co., Ltd.",panpan0000,,
 Sandbox,KubeArmor,ACHREF BEN SAAD,Accuknox,achrefbensaad,https://github.com/kubearmor/.project/blob/main/maintainers.yaml,cncf-KubeArmor-maintainers@lists.cncf.io
-,,Ankur Kothiwal,CERN,Ankurk99,,
+,,Ankur Kothiwal,The European Organization for Nuclear Research,Ankurk99,,
 ,,Anurag Kumar,Individual,kranurag7,,
 ,,Aryan Bakliwal,Accuknox,AryanBakliwal,,
 ,,Aryan Sharma,Accuknox,Aryan-sharma11,,
@@ -2381,7 +2397,7 @@ Sandbox,Submariner,Daniel Farrell,Red Hat LLC,dfarrell07,https://github.com/subm
 ,,Tom Pantelis,Red Hat LLC,tpantelis,,
 ,,,,vthapar,,
 ,,,,yboaron,,
-Sandbox,Telepresence,Breland Miley,OpenAI Inc.,breland-openai,https://github.com/telepresenceio/.project/blob/main/maintainers.yaml,cncf-telepresence-maintainers@lists.cncf.io
+Sandbox,Telepresence,Breland Miley,OpenAI Inc,breland-openai,https://github.com/telepresenceio/.project/blob/main/maintainers.yaml,cncf-telepresence-maintainers@lists.cncf.io
 ,,Błażej Gruszka,Individual,bgruszka,,
 ,,,,njayp,,
 ,,Thomas Hallgren,Tada AB,thallgren,,
