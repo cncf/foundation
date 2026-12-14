@@ -32,6 +32,8 @@ jobs:
         run: |
           python3 - <<'PY'
           import csv
+          import os
+          from collections import Counter
           from pathlib import Path
 
           output_path = Path("project-maintainers-.project.csv")
@@ -73,27 +75,70 @@ jobs:
           if legacy_rows and not (legacy_rows[0].get("Project") or "").strip():
               raise SystemExit("First legacy maintainer record is missing a project")
 
-          output_projects = {
-              row["Project"].strip().casefold()
-              for row in output_rows
-              if row.get("Project", "").strip()
-          }
-          legacy_projects = {
-              row["Project"].strip().casefold()
-              for row in legacy_rows
-              if row.get("Project", "").strip()
-          }
-          overlap = sorted(output_projects & legacy_projects)
-          if overlap:
+          def handles_by_project(rows, handle_field):
+              handles = {}
+              project = None
+              for row in rows:
+                  if (row.get("Project") or "").strip():
+                      project = row["Project"].strip().casefold()
+                  handle = (row.get(handle_field) or "").strip().casefold()
+                  handles.setdefault(project, Counter())[handle] += 1
+              return handles
+
+          output_handles = handles_by_project(output_rows, "GitHub Name")
+          legacy_handles = handles_by_project(legacy_rows, "Github Name")
+
+          # A project may appear in both sources only while both rosters list the
+          # same GitHub handles; maintainer-manager's records are then published.
+          overlap = set(output_handles) & set(legacy_handles)
+          mismatches = []
+          for project in sorted(overlap):
+              only_generated = output_handles[project] - legacy_handles[project]
+              only_legacy = legacy_handles[project] - output_handles[project]
+              if only_generated or only_legacy:
+                  mismatches.append(
+                      f"{project} (only in maintainer-manager: "
+                      f"{', '.join(sorted(only_generated)) or 'none'}; "
+                      f"only in project-maintainers.csv: "
+                      f"{', '.join(sorted(only_legacy)) or 'none'})"
+                  )
+          if mismatches:
               raise SystemExit(
-                  "Projects appear in both maintainer sources: " + ", ".join(overlap)
+                  "Projects in both maintainer sources have different rosters: "
+                  + "; ".join(mismatches)
               )
+          for project in sorted(overlap):
+              print(
+                  f"::notice::{project} is in both maintainer sources with the same "
+                  "roster; publishing the maintainer-manager records only"
+              )
+
+          kept_legacy_rows = []
+          project = None
+          lifecycle = ""
+          skipped_previous = False
+          for row in legacy_rows:
+              if row["Project"].strip():
+                  project = row["Project"].strip().casefold()
+              if row["Lifecycle"].strip():
+                  lifecycle = row["Lifecycle"]
+              if project in overlap:
+                  skipped_previous = True
+                  continue
+              # Keep the lifecycle that a skipped block would have passed down.
+              if skipped_previous and not row["Lifecycle"].strip():
+                  row = {**row, "Lifecycle": lifecycle}
+              skipped_previous = False
+              kept_legacy_rows.append(row)
+
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as env:
+              env.write(f"LEGACY_RECORD_COUNT={len(kept_legacy_rows)}\n")
 
           with output_path.open("w", newline="", encoding="utf-8") as destination:
               writer = csv.DictWriter(destination, fieldnames=output_columns)
               writer.writeheader()
               writer.writerows(output_rows)
-              for row in legacy_rows:
+              for row in kept_legacy_rows:
                   writer.writerow({
                       "Lifecycle": row["Lifecycle"],
                       "Project": row["Project"],
@@ -110,10 +155,10 @@ jobs:
           python3 - <<'PY'
           import csv
           import json
+          import os
           from pathlib import Path
 
           csv_path = Path("project-maintainers-.project.csv")
-          legacy_path = Path("project-maintainers.csv")
           json_path = Path("project-maintainers-.project.json")
           project_fields = ("Lifecycle", "Project", "maintainers.yaml", "Mailing List")
           current_project = None
@@ -138,8 +183,7 @@ jobs:
                               row[field] = current_project[field]
                   rows.append(row)
 
-          with legacy_path.open(newline="", encoding="utf-8") as source:
-              legacy_count = sum(1 for _ in csv.DictReader(source))
+          legacy_count = int(os.environ["LEGACY_RECORD_COUNT"])
           if legacy_count > len(rows):
               raise SystemExit("Legacy CSV has more records than the combined CSV")
 
