@@ -2612,6 +2612,15 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Dapr",
+    "Maintainer Name": "Casper Nielsen",
+    "Company": "Diagrid",
+    "GitHub Name": "CasperGN",
+    "maintainers.yaml": "https://github.com/dapr/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-dapr-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Dapr",
     "Maintainer Name": "Cassie Coyle",
     "Company": "Individual",
     "GitHub Name": "cicoyle",
@@ -2684,6 +2693,15 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Dapr",
+    "Maintainer Name": "Javier Aliaga",
+    "Company": "Individual",
+    "GitHub Name": "javier-aliaga",
+    "maintainers.yaml": "https://github.com/dapr/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-dapr-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Dapr",
     "Maintainer Name": "Josh van Leeuwen",
     "Company": "Diagrid",
     "GitHub Name": "JoshVanL",
@@ -2723,6 +2741,15 @@
     "Maintainer Name": "Mike Nguyen",
     "Company": "Individual",
     "GitHub Name": "mikeee",
+    "maintainers.yaml": "https://github.com/dapr/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-dapr-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Dapr",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "nelson-parente",
     "maintainers.yaml": "https://github.com/dapr/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-dapr-maintainers@lists.cncf.io"
   },
@@ -5311,6 +5338,942 @@
   },
   {
     "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Adolfo García Veytia",
+    "Company": "Carabiner Systems, Inc",
+    "GitHub Name": "puerco",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Adrian Moisey",
+    "Company": "Independent",
+    "GitHub Name": "adrianmoisey",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Anish Ramasekar",
+    "Company": "Microsoft",
+    "GitHub Name": "aramase",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Antonio Ojea",
+    "Company": "Google",
+    "GitHub Name": "aojea",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Arda Guclu",
+    "Company": "vCluster",
+    "GitHub Name": "ardaguclu",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Arnaud Meukam",
+    "Company": "Independent",
+    "GitHub Name": "ameukam",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Benjamin Elder",
+    "Company": "Google",
+    "GitHub Name": "BenTheElder",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Benjamin Wang",
+    "Company": "VMware",
+    "GitHub Name": "ahrtr",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Bowei Du",
+    "Company": "Google",
+    "GitHub Name": "bowei",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Brady Pratt",
+    "Company": "Red Hat",
+    "GitHub Name": "jbpratt",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Bridget Kromhout",
+    "Company": "Microsoft",
+    "GitHub Name": "bridgetkromhout",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Cailyn Edwards",
+    "Company": "Okta",
+    "GitHub Name": "cailyn-codes",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Carlos Tadeu Panato Jr.",
+    "Company": "Chainguard, Inc",
+    "GitHub Name": "cpanato",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Christoph Blecker",
+    "Company": "Red Hat",
+    "GitHub Name": "cblecker",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Ciprian Hacman",
+    "Company": "Microsoft",
+    "GitHub Name": "hakman",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Claudiu Belu",
+    "Company": "Cloudbase Solutions",
+    "GitHub Name": "claudiubelu",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Damien Grisonnet",
+    "Company": "Red Hat",
+    "GitHub Name": "dgrisonnet",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Dan Winship",
+    "Company": "Red Hat",
+    "GitHub Name": "danwinship",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Davanum Srinivas",
+    "Company": "NVIDIA",
+    "GitHub Name": "dims",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "David (Mengqi) Yu",
+    "Company": "Amazon",
+    "GitHub Name": "mengqiy",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "David Ashpole",
+    "Company": "Google",
+    "GitHub Name": "dashpole",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "David Eads",
+    "Company": "Red Hat",
+    "GitHub Name": "deads2k",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Dawn Chen",
+    "Company": "Google",
+    "GitHub Name": "dchen1107",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Derek Carr",
+    "Company": "Red Hat",
+    "GitHub Name": "derekwaynecarr",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Dipesh Rawat",
+    "Company": "IBM",
+    "GitHub Name": "dipesh-rawat",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Divya Mohan",
+    "Company": "SUSE",
+    "GitHub Name": "divya-mohan0209",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Dominik Marciński",
+    "Company": "Google",
+    "GitHub Name": "dom4ha",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Dylan-Daniel Page",
+    "Company": "Lambda AI",
+    "GitHub Name": "GenPage",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Eddie Zaneski",
+    "Company": "Defense Unicorns",
+    "GitHub Name": "eddiezane",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Fabrizio Pandini",
+    "Company": "VMware",
+    "GitHub Name": "fabriziopandini",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Federico Bongiovanni",
+    "Company": "Google",
+    "GitHub Name": "fedebongio",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Guilherme Cassolato",
+    "Company": "Red Hat",
+    "GitHub Name": "guicassolato",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Heba Elayoty",
+    "Company": "Microsoft",
+    "GitHub Name": "helayoty",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Hemant Kumar",
+    "Company": "Red Hat",
+    "GitHub Name": "gnufied",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Ian Coldwater",
+    "Company": "Independent",
+    "GitHub Name": "IanColdwater",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Ivan Valdes",
+    "Company": "Inmar Intelligence",
+    "GitHub Name": "ivanvc",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Jack Francis",
+    "Company": "Microsoft",
+    "GitHub Name": "jackfrancis",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Jan Šafránek",
+    "Company": "Red Hat",
+    "GitHub Name": "jsafrane",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Janet Kuo",
+    "Company": "Google",
+    "GitHub Name": "janetkuo",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Jason Deal",
+    "Company": "Amazon",
+    "GitHub Name": "jmdeal",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Jeremy Olmsted-Thompson",
+    "Company": "Google",
+    "GitHub Name": "jeremyot",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Joaquim Rocha",
+    "Company": "Amutable",
+    "GitHub Name": "joaquimrocha",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Joe Betz",
+    "Company": "Google",
+    "GitHub Name": "jpbetz",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Joel Speed",
+    "Company": "Red Hat",
+    "GitHub Name": "joelspeed",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "John Belamaric",
+    "Company": "Google",
+    "GitHub Name": "johnbelamaric",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Jordan Liggitt",
+    "Company": "Google",
+    "GitHub Name": "liggitt",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Josh Berkus",
+    "Company": "Red Hat",
+    "GitHub Name": "jberkus",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "JR Valdes",
+    "Company": "Red Hat",
+    "GitHub Name": "jrvaldes",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Justin Santa Barbara",
+    "Company": "Google",
+    "GitHub Name": "justinsb",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Kahiro Okina",
+    "Company": "Craftsman Software, Inc.",
+    "GitHub Name": "kahirokunn",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Kaslin Fields",
+    "Company": "Google",
+    "GitHub Name": "kaslin",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Kat Cosgrove",
+    "Company": "VillageSQL",
+    "GitHub Name": "katcosgrove",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Kenneth Owens",
+    "Company": "Snowflake",
+    "GitHub Name": "kow3ns",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Kensei Nakada",
+    "Company": "Independent",
+    "GitHub Name": "sanposhiho",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Kuba Tużnik",
+    "Company": "Google",
+    "GitHub Name": "towca",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Laura Lorenz",
+    "Company": "Independent",
+    "GitHub Name": "lauralorenz",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Lubomir Ivanov",
+    "Company": "Independent",
+    "GitHub Name": "neolit123",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Maciej Skoczeń",
+    "Company": "Google",
+    "GitHub Name": "macsko",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Maciej Szulik",
+    "Company": "Defense Unicorns",
+    "GitHub Name": "soltysh",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Madhav Jivrajani",
+    "Company": "VMware",
+    "GitHub Name": "MadhavJivrajani",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Mahamed Ali",
+    "Company": "Cisco",
+    "GitHub Name": "upodroid",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Marcel Zieba",
+    "Company": "Isovalent",
+    "GitHub Name": "marseel",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Marek Siarkowicz",
+    "Company": "Google",
+    "GitHub Name": "serathius",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Mario Fahlandt",
+    "Company": "Kubermatic GmbH",
+    "GitHub Name": "mfahlandt",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Mark Rossetti",
+    "Company": "Microsoft",
+    "GitHub Name": "marosset",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Marko Mudrinić",
+    "Company": "Kubermatic",
+    "GitHub Name": "xmudrii",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Marly Salazar",
+    "Company": "Edera",
+    "GitHub Name": "mpuckett159",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Matt Matejczyk",
+    "Company": "Google",
+    "GitHub Name": "mm4tt",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Micah Hausler",
+    "Company": "Amazon",
+    "GitHub Name": "micahhausler",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Michael McCune",
+    "Company": "Red Hat",
+    "GitHub Name": "elmiko",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Michael Zappa",
+    "Company": "Microsoft",
+    "GitHub Name": "mikezappa87",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Michelle Au",
+    "Company": "Google",
+    "GitHub Name": "msau42",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Michelle Shepardson",
+    "Company": "Independent",
+    "GitHub Name": "michelle192837",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Mo Khan",
+    "Company": "Microsoft",
+    "GitHub Name": "enj",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Mrunal Patel",
+    "Company": "Red Hat",
+    "GitHub Name": "mrunalp",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Nabarun Pal",
+    "Company": "Broadcom",
+    "GitHub Name": "palnabarun",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Natali Vlatko",
+    "Company": "Cisco",
+    "GitHub Name": "natalisucks",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Omer Aplatony",
+    "Company": "NVIDIA",
+    "GitHub Name": "omerap12",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Paco Xu 徐俊杰",
+    "Company": "DaoCloud",
+    "GitHub Name": "pacoxu",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Patrick Ohly",
+    "Company": "Intel",
+    "GitHub Name": "pohly",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Peter Hunt",
+    "Company": "Red Hat",
+    "GitHub Name": "haircommander",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Pranshu Srivastava",
+    "Company": "Red Hat",
+    "GitHub Name": "rexagod",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Priyanka Saggu",
+    "Company": "SUSE",
+    "GitHub Name": "Priyankasaggu11929",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Qiming Teng",
+    "Company": "Sangfor Technologies",
+    "GitHub Name": "tengqm",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Rey Lejano",
+    "Company": "Red Hat",
+    "GitHub Name": "reylejano",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Richa Banker",
+    "Company": "Google",
+    "GitHub Name": "richabanker",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Rita Zhang",
+    "Company": "CoreWeave",
+    "GitHub Name": "ritazh",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Sascha Grunert",
+    "Company": "Red Hat",
+    "GitHub Name": "saschagrunert",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Sergey Kanzhelev",
+    "Company": "Google",
+    "GitHub Name": "SergeyKanzhelev",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Shyam Jeedigunta",
+    "Company": "Amazon",
+    "GitHub Name": "shyamjvs",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Siyuan Zhang",
+    "Company": "Google",
+    "GitHub Name": "siyuanfoundation",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Stefan Büringer",
+    "Company": "VMware",
+    "GitHub Name": "sbueringer",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Stefan Schimanski",
+    "Company": "NVIDIA",
+    "GitHub Name": "sttts",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Stephen Augustus",
+    "Company": "Bloomberg",
+    "GitHub Name": "justaugustus",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Stephen Kitt",
+    "Company": "Red Hat",
+    "GitHub Name": "skitt",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Tabitha Sable",
+    "Company": "Datadog",
+    "GitHub Name": "tabbysable",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Tim Hockin",
+    "Company": "Google",
+    "GitHub Name": "thockin",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Verónica López",
+    "Company": "AuthZed",
+    "GitHub Name": "Verolop",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Walter Fender",
+    "Company": "Google",
+    "GitHub Name": "cheftako",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Wei Fu",
+    "Company": "Google",
+    "GitHub Name": "fuweid",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Wojciech Tyczynski",
+    "Company": "Google",
+    "GitHub Name": "wojtek-t",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Xander Grzywinski",
+    "Company": "Independent",
+    "GitHub Name": "salaxander",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Xing Yang",
+    "Company": "VMware",
+    "GitHub Name": "xing-yang",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Kubernetes",
+    "Maintainer Name": "Yuanliang Zhang",
+    "Company": "Microsoft",
+    "GitHub Name": "zylxjtu",
+    "maintainers.yaml": "https://github.com/cncf/maintainer-manager/blob/main/tmp/kubernetes/maintainers.txt",
+    "Mailing List": "cncf-kubernetes-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
     "Project": "KubeVirt",
     "Maintainer Name": "Andrew Burden",
     "Company": "KubeVirt",
@@ -7644,7 +8607,7 @@
     "Lifecycle": "Incubating",
     "Project": "Backstage",
     "Maintainer Name": "Paul Schultz",
-    "Company": "Individual",
+    "Company": "Red Hat LLC",
     "GitHub Name": "schultzp2020",
     "maintainers.yaml": "https://github.com/backstage/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-backstage-maintainers@lists.cncf.io"
@@ -9362,18 +10325,18 @@
   {
     "Lifecycle": "Incubating",
     "Project": "Longhorn",
-    "Maintainer Name": "David Ko",
-    "Company": "SUSE LLC",
-    "GitHub Name": "innobead",
+    "Maintainer Name": "David Cheng",
+    "Company": "Individual",
+    "GitHub Name": "davidcheng0922",
     "maintainers.yaml": "https://github.com/longhorn/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-longhorn-maintainers@lists.cncf.io"
   },
   {
     "Lifecycle": "Incubating",
     "Project": "Longhorn",
-    "Maintainer Name": "",
-    "Company": "",
-    "GitHub Name": "davidcheng0922",
+    "Maintainer Name": "David Ko",
+    "Company": "SUSE LLC",
+    "GitHub Name": "innobead",
     "maintainers.yaml": "https://github.com/longhorn/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-longhorn-maintainers@lists.cncf.io"
   },
@@ -9552,7 +10515,7 @@
     "Lifecycle": "Incubating",
     "Project": "Metal³",
     "Maintainer Name": "Ádám Rozmán",
-    "Company": "Ericsson",
+    "Company": "Individual",
     "GitHub Name": "Rozzii",
     "maintainers.yaml": "https://github.com/metal3-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-metal3-io-maintainers@lists.cncf.io"
@@ -13520,8 +14483,8 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Curvine",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "John John",
+    "Company": "Individual",
     "GitHub Name": "jlon",
     "maintainers.yaml": "https://github.com/CurvineIO/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-curvine-maintainers@lists.cncf.io"
@@ -18371,18 +19334,18 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Meshery",
-    "Maintainer Name": "Shivay Lamba",
-    "Company": "Couchbase, Inc.",
-    "GitHub Name": "shivaylamba",
+    "Maintainer Name": "Saraj Singh",
+    "Company": "Individual",
+    "GitHub Name": "sarajkrishnasingh",
     "maintainers.yaml": "https://github.com/meshery/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-meshery-maintainers@lists.cncf.io"
   },
   {
     "Lifecycle": "Sandbox",
     "Project": "Meshery",
-    "Maintainer Name": "Sudhanshu Dasgupta",
-    "Company": "Individual",
-    "GitHub Name": "sudhanshutech",
+    "Maintainer Name": "Shivay Lamba",
+    "Company": "Couchbase, Inc.",
+    "GitHub Name": "shivaylamba",
     "maintainers.yaml": "https://github.com/meshery/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-meshery-maintainers@lists.cncf.io"
   },
@@ -19523,9 +20486,63 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Akash Singhal",
+    "Company": "Individual",
+    "GitHub Name": "akashsinghal",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
     "Maintainer Name": "Andrew Block",
     "Company": "Red Hat",
     "GitHub Name": "sabre1041",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Billy Zha",
+    "Company": "",
+    "GitHub Name": "qweeah",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "David Festal",
+    "Company": "Red Hat LLC",
+    "GitHub Name": "davidfestal",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Feynman Zhou",
+    "Company": "Cloud Computing HK Limited",
+    "GitHub Name": "FeynmanZhou",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Flavio Castelli",
+    "Company": "SUSE LLC",
+    "GitHub Name": "flavio",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Matthew Fisher",
+    "Company": "Fermyon Technologies",
+    "GitHub Name": "bacongobbler",
     "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
   },
@@ -19541,6 +20558,15 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Samson Amaugo",
+    "Company": "Microsoft Corporation",
+    "GitHub Name": "sammychinedu2ky",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
     "Maintainer Name": "Shiwei Zhang",
     "Company": "Microsoft",
     "GitHub Name": "shizhMSFT",
@@ -19550,9 +20576,54 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Sylvia Lei",
+    "Company": "",
+    "GitHub Name": "Wwwsylvia",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Tanvir Tian",
+    "Company": "Individual",
+    "GitHub Name": "TanvirTian",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Taylor Thomas",
+    "Company": "Akuity, Inc.",
+    "GitHub Name": "thomastaylor312",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
     "Maintainer Name": "Terry Howe",
     "Company": "Individual",
     "GitHub Name": "TerryHowe",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "Vanessasaurus vsoch",
+    "Company": "Individual",
+    "GitHub Name": "vsoch",
+    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "ORAS (OCI Registry as Storage)",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "wangxiaoxuan273",
     "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
   },
@@ -20156,15 +21227,6 @@
     "Maintainer Name": "Ngô Lê",
     "Company": "Individual",
     "GitHub Name": "armistcxy",
-    "maintainers.yaml": "https://github.com/pipe-cd/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-PipeCD-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Sandbox",
-    "Project": "PipeCD",
-    "Maintainer Name": "Shinnosuke Sawada-Dazai",
-    "Company": "Individual",
-    "GitHub Name": "Warashi",
     "maintainers.yaml": "https://github.com/pipe-cd/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-PipeCD-maintainers@lists.cncf.io"
   },
@@ -22192,915 +23254,6 @@
     "GitHub Name": "tych0",
     "maintainers.yaml": "https://github.com/project-zot/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-zot-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes steering",
-    "Maintainer Name": "Janet Kuo",
-    "Company": "Google",
-    "GitHub Name": "janetkuo",
-    "maintainers.yaml": "https://git.k8s.io/steering#members",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes steering",
-    "Maintainer Name": "Kat Cosgrove",
-    "Company": "VillageSQL",
-    "GitHub Name": "katcosgrove",
-    "maintainers.yaml": "https://git.k8s.io/steering#members",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes steering",
-    "Maintainer Name": "Maciej Szulik",
-    "Company": "Defense Unicorns",
-    "GitHub Name": "soltysh",
-    "maintainers.yaml": "https://git.k8s.io/steering#members",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes steering",
-    "Maintainer Name": "Michael McCune",
-    "Company": "Red Hat",
-    "GitHub Name": "elmiko",
-    "maintainers.yaml": "https://git.k8s.io/steering#members",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes steering",
-    "Maintainer Name": "Paco Xu 徐俊杰",
-    "Company": "DaoCloud",
-    "GitHub Name": "pacoxu",
-    "maintainers.yaml": "https://git.k8s.io/steering#members",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes steering",
-    "Maintainer Name": "Priyanka Saggu",
-    "Company": "SUSE",
-    "GitHub Name": "Priyankasaggu11929",
-    "maintainers.yaml": "https://git.k8s.io/steering#members",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes steering",
-    "Maintainer Name": "Rita Zhang",
-    "Company": "CoreWeave",
-    "GitHub Name": "ritazh",
-    "maintainers.yaml": "https://git.k8s.io/steering#members",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Adolfo García Veytia",
-    "Company": "Carabiner Systems, Inc",
-    "GitHub Name": "puerco",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Adrian Moisey",
-    "Company": "SalesLoft",
-    "GitHub Name": "adrianmoisey",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Anish Ramasekar",
-    "Company": "Microsoft",
-    "GitHub Name": "aramase",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Antonio Ojea",
-    "Company": "Google",
-    "GitHub Name": "aojea",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Arda Guclu",
-    "Company": "Red Hat",
-    "GitHub Name": "ardaglu",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Arnaud Meukam",
-    "Company": "Independent",
-    "GitHub Name": "ameukam",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Benjamin Elder",
-    "Company": "Google",
-    "GitHub Name": "BenTheElder",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Benjamin Wang",
-    "Company": "VMware",
-    "GitHub Name": "ahrtr",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Bowei Du",
-    "Company": "Google",
-    "GitHub Name": "bowei",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Brady Pratt",
-    "Company": "Red Hat",
-    "GitHub Name": "jbpratt",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Bridget Kromhout",
-    "Company": "Microsoft",
-    "GitHub Name": "bridgetkromhout",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Cailyn Edwards",
-    "Company": "Okta",
-    "GitHub Name": "cailyn-codes",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Carlos Tadeu Panato Jr.",
-    "Company": "Chainguard, Inc",
-    "GitHub Name": "cpanato",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Christoph Blecker",
-    "Company": "Red Hat",
-    "GitHub Name": "cblecker",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Ciprian Hacman",
-    "Company": "Microsoft",
-    "GitHub Name": "hakman",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Claudiu Belu",
-    "Company": "Cloudbase Solutions",
-    "GitHub Name": "claudiubelu",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Damien Grisonnet",
-    "Company": "Red Hat",
-    "GitHub Name": "dgrisonnet",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Dan Winship",
-    "Company": "Red Hat",
-    "GitHub Name": "danwinship",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Davanum Srinivas",
-    "Company": "NVIDIA",
-    "GitHub Name": "dims",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "David (Mengqi) Yu",
-    "Company": "Amazon",
-    "GitHub Name": "mengqiy",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "David Ashpole",
-    "Company": "Google",
-    "GitHub Name": "dashpole",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "David Eads",
-    "Company": "Red Hat",
-    "GitHub Name": "deads2k",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Dawn Chen",
-    "Company": "Google",
-    "GitHub Name": "dchen1107",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Derek Carr",
-    "Company": "Red Hat",
-    "GitHub Name": "derekwaynecarr",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Dipesh Rawat",
-    "Company": "IBM",
-    "GitHub Name": "dipesh-rawat",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Divya Mohan",
-    "Company": "SUSE",
-    "GitHub Name": "divya-mohan0209",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Dominik Marciński",
-    "Company": "Google",
-    "GitHub Name": "dom4ha",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Dylan-Daniel Page",
-    "Company": "Lambda AI",
-    "GitHub Name": "GenPage",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Eddie Zaneski",
-    "Company": "Defense Unicorns",
-    "GitHub Name": "eddiezane",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Fabrizio Pandini",
-    "Company": "VMware",
-    "GitHub Name": "fabriziopandini",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Federico Bongiovanni",
-    "Company": "Google",
-    "GitHub Name": "fedebongio",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Guilherme Cassolato",
-    "Company": "Red Hat",
-    "GitHub Name": "guicassolato",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Hemant Kumar",
-    "Company": "Red Hat",
-    "GitHub Name": "gnufied",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Ian Coldwater",
-    "Company": "Independent",
-    "GitHub Name": "IanColdwater",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Ivan Valdes",
-    "Company": "Inmar Intelligence",
-    "GitHub Name": "ivanvc",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Jack Francis",
-    "Company": "Microsoft",
-    "GitHub Name": "jackfrancis",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Jan Šafránek",
-    "Company": "Red Hat",
-    "GitHub Name": "jsafrane",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Jeremy Olmsted-Thompson",
-    "Company": "Google",
-    "GitHub Name": "jeremyot",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Jeremy Rickard",
-    "Company": "Microsoft",
-    "GitHub Name": "jeremyrickard",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Joaquim Rocha",
-    "Company": "Amutable",
-    "GitHub Name": "joaquimrocha",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Joe Betz",
-    "Company": "Google",
-    "GitHub Name": "jpbetz",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Joel Speed",
-    "Company": "Red Hat",
-    "GitHub Name": "joelspeed",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "John Belamaric",
-    "Company": "Google",
-    "GitHub Name": "johnbelamaric",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Jordan Liggitt",
-    "Company": "Google",
-    "GitHub Name": "liggitt",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Josh Berkus",
-    "Company": "Red Hat",
-    "GitHub Name": "jberkus",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "JR Valdes",
-    "Company": "Red Hat",
-    "GitHub Name": "jrvaldes",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Justin Santa Barbara",
-    "Company": "Google",
-    "GitHub Name": "justinsb",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Kahiro Okina",
-    "Company": "Craftsman Software, Inc.",
-    "GitHub Name": "kahirokunn",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Kaslin Fields",
-    "Company": "Google",
-    "GitHub Name": "kaslin",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Kensei Nakada",
-    "Company": "Independent",
-    "GitHub Name": "sanposhiho",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Kenneth Owens",
-    "Company": "Snowflake",
-    "GitHub Name": "kow3ns",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Kuba Tużnik",
-    "Company": "Google",
-    "GitHub Name": "towca",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Lubomir Ivanov",
-    "Company": "Independent",
-    "GitHub Name": "neolit123",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Maciej Skoczeń",
-    "Company": "Google",
-    "GitHub Name": "macsko",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Madhav Jivrajani",
-    "Company": "VMware",
-    "GitHub Name": "MadhavJivrajani",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Mahamed Ali",
-    "Company": "Cisco",
-    "GitHub Name": "upodroid",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Marcel Zieba",
-    "Company": "Isovalent",
-    "GitHub Name": "marseel",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Marek Siarkowicz",
-    "Company": "Google",
-    "GitHub Name": "serathius",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Mario Fahlandt",
-    "Company": "Kubermatic GmbH",
-    "GitHub Name": "mfahlandt",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Mark Rossetti",
-    "Company": "Microsoft",
-    "GitHub Name": "marosset",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Marko Mudrinić",
-    "Company": "Kubermatic",
-    "GitHub Name": "xmudrii",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Marly Salazar",
-    "Company": "Independent",
-    "GitHub Name": "mpuckett159",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Micah Hausler",
-    "Company": "Amazon",
-    "GitHub Name": "micahhausler",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Michael Zappa",
-    "Company": "Microsoft",
-    "GitHub Name": "mikezappa87",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Michelle Au",
-    "Company": "Google",
-    "GitHub Name": "msau42",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Michelle Shepardson",
-    "Company": "Google",
-    "GitHub Name": "michelle192837",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Mo Khan",
-    "Company": "Microsoft",
-    "GitHub Name": "enj",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Mrunal Patel",
-    "Company": "Red Hat",
-    "GitHub Name": "mrunalp",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Nabarun Pal",
-    "Company": "Broadcom",
-    "GitHub Name": "palnabarun",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Natali Vlatko",
-    "Company": "Cisco",
-    "GitHub Name": "natalisucks",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Omer Aplatony",
-    "Company": "NVIDIA",
-    "GitHub Name": "omerap12",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Patrick Ohly",
-    "Company": "Intel",
-    "GitHub Name": "pohly",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Peter Hunt",
-    "Company": "Red Hat",
-    "GitHub Name": "haircommander",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Pranshu Srivastava",
-    "Company": "Red Hat",
-    "GitHub Name": "rexagod",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Qiming Teng",
-    "Company": "Sangfor Technologies",
-    "GitHub Name": "tengqm",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Rey Lejano",
-    "Company": "Red Hat",
-    "GitHub Name": "reylejano",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Richa Banker",
-    "Company": "Google",
-    "GitHub Name": "richabanker",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Sascha Grunert",
-    "Company": "Red Hat",
-    "GitHub Name": "saschagrunert",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Sergey Kanzhelev",
-    "Company": "Google",
-    "GitHub Name": "SergeyKanzhelev",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Shyam Jeedigunta",
-    "Company": "Amazon",
-    "GitHub Name": "shyamjvs",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Siyuan Zhang",
-    "Company": "Google",
-    "GitHub Name": "siyuanfoundation",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Stefan Büringer",
-    "Company": "VMware",
-    "GitHub Name": "sbueringer",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Stefan Schimanski",
-    "Company": "Upbound",
-    "GitHub Name": "sttts",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Stephen Augustus",
-    "Company": "Bloomberg",
-    "GitHub Name": "justaugustus",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Stephen Kitt",
-    "Company": "Red Hat",
-    "GitHub Name": "skitt",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Tabitha Sable",
-    "Company": "Datadog",
-    "GitHub Name": "tabbysable",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Tim Hockin",
-    "Company": "Google",
-    "GitHub Name": "thockin",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Verónica López",
-    "Company": "AuthZed",
-    "GitHub Name": "Verolop",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Walter Fender",
-    "Company": "Google",
-    "GitHub Name": "cheftako",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Wei Fu",
-    "Company": "Google",
-    "GitHub Name": "fuweid89",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Wojciech Tyczynski",
-    "Company": "Google",
-    "GitHub Name": "wojtek-t",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Xander Grzywinski",
-    "Company": "Independent",
-    "GitHub Name": "salaxander",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Xing Yang",
-    "Company": "VMware",
-    "GitHub Name": "xing-yang",
-    "maintainers.yaml": "",
-    "Mailing List": ""
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Kubernetes maintainers",
-    "Maintainer Name": "Yuanliang Zhang",
-    "Company": "Microsoft",
-    "GitHub Name": "zylxjtu",
-    "maintainers.yaml": "",
-    "Mailing List": ""
   },
   {
     "Lifecycle": "Graduated",
