@@ -1523,7 +1523,7 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Crossplane",
-    "Maintainer Name": "Ana-Maria Gârlău",
+    "Maintainer Name": "Ana-Maria Garlau",
     "Company": "Individual",
     "GitHub Name": "anagarlau",
     "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
@@ -3018,7 +3018,7 @@
     "Lifecycle": "Graduated",
     "Project": "Envoy",
     "Maintainer Name": "Gavrish Prabhu",
-    "Company": "Individual",
+    "Company": "Nutanix, Inc.",
     "GitHub Name": "gavrissh",
     "maintainers.yaml": "https://github.com/envoyproxy/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-envoy-maintainers@lists.cncf.io"
@@ -9894,7 +9894,7 @@
     "Lifecycle": "Incubating",
     "Project": "Kserve",
     "Maintainer Name": "Gavrish Prabhu",
-    "Company": "Individual",
+    "Company": "Nutanix, Inc.",
     "GitHub Name": "gavrissh",
     "maintainers.yaml": "https://github.com/kserve/.project/blob/main/maintainers.yaml",
     "Mailing List": "kserve-maintainers@lists.cncf.io"
@@ -15041,8 +15041,8 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "gVisor",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "Lucas Manning",
+    "Company": "Individual",
     "GitHub Name": "manninglucas",
     "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
@@ -15122,8 +15122,8 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "gVisor",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "Zach Koopmans",
+    "Company": "Individual",
     "GitHub Name": "zkoopmans",
     "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
@@ -16778,8 +16778,8 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "kgateway",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "Alexander Liu",
+    "Company": "Individual",
     "GitHub Name": "alexliu541",
     "maintainers.yaml": "https://github.com/kgateway-dev/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kgateway-maintainers@lists.cncf.io"
