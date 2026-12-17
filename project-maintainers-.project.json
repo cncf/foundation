@@ -2747,8 +2747,8 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Dapr",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "Nelson Arieira Parente",
+    "Company": "Individual",
     "GitHub Name": "nelson-parente",
     "maintainers.yaml": "https://github.com/dapr/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-dapr-maintainers@lists.cncf.io"
@@ -12622,6 +12622,15 @@
     "Project": "Armada",
     "Maintainer Name": "",
     "Company": "",
+    "GitHub Name": "d2burkhalter",
+    "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Armada",
+    "Maintainer Name": "",
+    "Company": "",
     "GitHub Name": "d80tb7",
     "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
@@ -12649,6 +12658,15 @@
     "Project": "Armada",
     "Maintainer Name": "",
     "Company": "",
+    "GitHub Name": "dompolochak",
+    "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Armada",
+    "Maintainer Name": "",
+    "Company": "",
     "GitHub Name": "eleanorpratt",
     "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
@@ -12668,6 +12686,15 @@
     "Maintainer Name": "Geoffrey Wilson",
     "Company": "gr-oss.io",
     "GitHub Name": "suprjinx",
+    "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Armada",
+    "Maintainer Name": "Ian Hockett",
+    "Company": "Individual",
+    "GitHub Name": "ianhockett",
     "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
   },
@@ -12749,6 +12776,33 @@
     "Maintainer Name": "",
     "Company": "",
     "GitHub Name": "samclark",
+    "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Armada",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "Sigele",
+    "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Armada",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "williamvega",
+    "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Armada",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "YHines004",
     "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
   },
@@ -13385,18 +13439,18 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "CAIPE",
-    "Maintainer Name": "",
-    "Company": "",
-    "GitHub Name": "niallthomson",
+    "Maintainer Name": "Shubham Bakshi",
+    "Company": "Cisco Systems, Inc.",
+    "GitHub Name": "subbaksh",
     "maintainers.yaml": "https://github.com/caipe-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-caipe-maintainers@lists.cncf.io"
   },
   {
     "Lifecycle": "Sandbox",
     "Project": "CAIPE",
-    "Maintainer Name": "Shubham Bakshi",
-    "Company": "Cisco Systems, Inc.",
-    "GitHub Name": "subbaksh",
+    "Maintainer Name": "Sibu Thomas Mathew",
+    "Company": "Individual",
+    "GitHub Name": "sibuthomasmathew",
     "maintainers.yaml": "https://github.com/caipe-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-caipe-maintainers@lists.cncf.io"
   },
@@ -15626,18 +15680,18 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Inspektor Gadget",
-    "Maintainer Name": "Burak Ok",
+    "Maintainer Name": "Bob Builder",
     "Company": "Individual",
-    "GitHub Name": "burak-ok",
+    "GitHub Name": "blixtra",
     "maintainers.yaml": "https://github.com/inspektor-gadget/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-InspektorGadget-maintainers@lists.cncf.io"
   },
   {
     "Lifecycle": "Sandbox",
     "Project": "Inspektor Gadget",
-    "Maintainer Name": "Chris Kühl",
+    "Maintainer Name": "Burak Ok",
     "Company": "Individual",
-    "GitHub Name": "blixtra",
+    "GitHub Name": "burak-ok",
     "maintainers.yaml": "https://github.com/inspektor-gadget/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-InspektorGadget-maintainers@lists.cncf.io"
   },
@@ -16286,15 +16340,6 @@
     "Maintainer Name": "Mauro Morales",
     "Company": "Spectro Cloud, Inc.",
     "GitHub Name": "mauromorales",
-    "maintainers.yaml": "https://github.com/kairos-io/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-kairos-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Sandbox",
-    "Project": "Kairos",
-    "Maintainer Name": "Rishi Anand",
-    "Company": "Spectro Cloud, Inc.",
-    "GitHub Name": "rishi-anand",
     "maintainers.yaml": "https://github.com/kairos-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kairos-maintainers@lists.cncf.io"
   },
@@ -17984,8 +18029,8 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Kubean",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "kyrie kyrie",
+    "Company": "Individual",
     "GitHub Name": "KubeKyrie",
     "maintainers.yaml": "https://github.com/kubean-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kubean-maintainers@lists.cncf.io"
@@ -21998,8 +22043,8 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "SchemaHero",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "Nico Feulner",
+    "Company": "Individual",
     "GitHub Name": "nico151999",
     "maintainers.yaml": "https://github.com/schemahero/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-schemahero-maintainers@lists.cncf.io"

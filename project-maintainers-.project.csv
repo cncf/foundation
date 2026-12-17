@@ -304,7 +304,7 @@ Graduated,Dapr,Albert Callarisa,Diagrid,acroca,https://github.com/dapr/.project/
 ,,Mark Fussell,Diagrid,msfussell,,
 ,,Mauricio Salatino,Individual,salaboy,,
 ,,Mike Nguyen,Individual,mikeee,,
-,,,,nelson-parente,,
+,,Nelson Arieira Parente,Individual,nelson-parente,,
 ,,Nicholas Greenfield,Microsoft Corporation,greenie-msft,,
 ,,Paul Yuknewicz,Individual,paulyuk,,
 ,,,,philliphoff,,
@@ -1401,12 +1401,15 @@ Sandbox,Apicurio Registry,Carles Arnal,Individual,carlesarnal,https://github.com
 ,,,,nikishapatil26,,
 ,,Paolo Antinori,IBM,paoloantinori,,
 ,,Vandana Yadav,Individual,vandanayadav7,,
-Sandbox,Armada,,,d80tb7,https://github.com/armadaproject/.project/blob/main/maintainers.yaml,cncf-armada-maintainers@lists.cncf.io
+Sandbox,Armada,,,d2burkhalter,https://github.com/armadaproject/.project/blob/main/maintainers.yaml,cncf-armada-maintainers@lists.cncf.io
+,,,,d80tb7,,
 ,,Dave Gantenbein,G-Research,dave-gantenbein,,
 ,,Dejan Pejčev,Individual,dejanzele,,
+,,,,dompolochak,,
 ,,,,eleanorpratt,,
 ,,,,gabrielgalera,,
 ,,Geoffrey Wilson,gr-oss.io,suprjinx,,
+,,Ian Hockett,Individual,ianhockett,,
 ,,,,JamesMurkin,,
 ,,John Popplewell,Individual,j8169,,
 ,,Martynas Asipauskas,Individual,masipauskas,,
@@ -1416,6 +1419,9 @@ Sandbox,Armada,,,d80tb7,https://github.com/armadaproject/.project/blob/main/main
 ,,,,richscott,,
 ,,,,robertdavidsmith,,
 ,,,,samclark,,
+,,,,Sigele,,
+,,,,williamvega,,
+,,,,YHines004,,
 ,,,,zuqq,,
 Sandbox,Athenz,Abhijeet V,Capital One Financial Corporation,abvaidya,https://github.com/AthenZ/.project/blob/main/maintainers.yaml,cncf-athenz-maintainers@lists.cncf.io
 ,,Henry Avetisyan,Yahoo Inc.,havetisyan,,
@@ -1486,8 +1492,8 @@ Sandbox,CAIPE,,,adickinson72,https://github.com/caipe-io/.project/blob/main/main
 ,,,,cisco-erilutz,,
 ,,Hasith Kalpage,"Cisco Systems, Inc.",haskalpa,,
 ,,Kevin Kevin,Individual,kevkantes,,
-,,,,niallthomson,,
 ,,Shubham Bakshi,"Cisco Systems, Inc.",subbaksh,,
+,,Sibu Thomas Mathew,Individual,sibuthomasmathew,,
 ,,Sri Aradhyula,"Cisco Systems, Inc.",sriaradhyula,,
 ,,Sunny Whang,"Cisco Systems, Inc.",suwhang-cisco,,
 Sandbox,Capsule,Adriano Pezzuto,CLASTIX,bsctl,https://github.com/projectcapsule/.project/blob/main/maintainers.yaml,cncf-capsule-maintainers@lists.cncf.io
@@ -1735,8 +1741,8 @@ Sandbox,Hyperlight,Dan Chiarlone,Microsoft,danbugs,https://github.com/hyperlight
 Sandbox,Inclavare Containers,Jia Zhang,"ALIBABA.COM, INC.",jiazhang0,https://github.com/inclavare-containers/.project/blob/main/maintainers.yaml,cncf-inclavare-maintainers@lists.cncf.io
 ,,YangLiang YangLiang,Intel Corporation,YangLiang3,,
 Sandbox,Inspektor Gadget,Alban Crequy,Individual,alban,https://github.com/inspektor-gadget/.project/blob/main/maintainers.yaml,cncf-InspektorGadget-maintainers@lists.cncf.io
+,,Bob Builder,Individual,blixtra,,
 ,,Burak Ok,Individual,burak-ok,,
-,,Chris Kühl,Individual,blixtra,,
 ,,Claudia Marcu,Individual,claudiamarcubina,,
 ,,Francis Laniel,Individual,eiffel-fl,,
 ,,Jose Blanquicet,Individual,blanquicet,,
@@ -1809,7 +1815,6 @@ Sandbox,Kairos,Dimitris Karakasilis,"Spectro Cloud, Inc.",jimmykarily,https://gi
 ,,Ettore Di Giacinto,"Spectro Cloud, Inc.",mudler,,
 ,,Itxaka Serrano,"Spectro Cloud, Inc.",itxaka,,
 ,,Mauro Morales,"Spectro Cloud, Inc.",mauromorales,,
-,,Rishi Anand,"Spectro Cloud, Inc.",rishi-anand,,
 ,,William Rizzo,Mirantis,wrkode,,
 Sandbox,Kanister,,,alka-infracloud,https://github.com/kanisterio/.project/blob/main/maintainers.yaml,cncf-kanister-maintainers@lists.cncf.io
 ,,,,julio-lopez,,
@@ -1997,7 +2002,7 @@ Sandbox,Kubean,,,0ekk,https://github.com/kubean-io/.project/blob/main/maintainer
 ,,,,FloatXD,,
 ,,,,hangscer8,,
 ,,Kay Yan,"DaoCloud Network Technology Co., Ltd.",yankay,,
-,,,,KubeKyrie,,
+,,kyrie kyrie,Individual,KubeKyrie,,
 ,,Michael Yao,"DaoCloud Network Technology Co., Ltd.",windsonsea,,
 ,,xiao zhang,Individual,wawa0210,,
 ,,Yuanhang Pan,"DaoCloud Network Technology Co., Ltd.",panpan0000,,
@@ -2443,7 +2448,7 @@ Sandbox,SchemaHero,Ales Verbic,Individual,verbotenj,https://github.com/schemaher
 ,,Dmitriy Ivolgin,"Replicated, Inc.",divolgin,,
 ,,Ethan Mosbaugh,"Replicated, Inc.",emosbaugh,,
 ,,Mark Pundsack,Styra Inc,marccampbell,,
-,,,,nico151999,,
+,,Nico Feulner,Individual,nico151999,,
 ,,,,sgalsaleh,,
 Sandbox,Score,Chris Stephenson,Individual,chris-stephenson,https://github.com/score-spec/.project/blob/main/maintainers.yaml,cncf-score-maintainers@lists.cncf.io
 ,,Mathieu Benoit,Docker,mathieu-benoit,,
