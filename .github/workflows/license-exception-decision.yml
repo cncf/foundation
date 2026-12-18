@@ -162,12 +162,20 @@ jobs:
           cd license-exceptions
           node scripts/generate-all.js
 
+      - name: Mint GitHub App token
+        id: pr_bot_token
+        if: steps.parse.outputs.count != '0'
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          app-id: ${{ vars.PR_BOT_APP_ID }}
+          private-key: ${{ secrets.PR_BOT_PRIVATE_KEY }}
+
       - name: Create Pull Request
         id: create-pr
         if: steps.parse.outputs.count != '0'
         uses: peter-evans/create-pull-request@v6
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ steps.pr_bot_token.outputs.token }}
           signoff: true
           assignees: joannalee333
           branch: license-exception-${{ github.event.issue.number }}
