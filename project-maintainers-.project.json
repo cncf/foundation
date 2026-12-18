@@ -1631,15 +1631,6 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Crossplane",
-    "Maintainer Name": "Cem Mergenci",
-    "Company": "Individual",
-    "GitHub Name": "mergenci",
-    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Crossplane",
     "Maintainer Name": "Christopher Haar",
     "Company": "Upbound, Inc.",
     "GitHub Name": "haarchri",
@@ -1820,6 +1811,15 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Crossplane",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "gravufo",
+    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Crossplane",
     "Maintainer Name": "Harsh harshthakur9030",
     "Company": "Infracloud Technologies INC",
     "GitHub Name": "RealHarshThakur",
@@ -1859,15 +1859,6 @@
     "Maintainer Name": "",
     "Company": "",
     "GitHub Name": "iainlane",
-    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Crossplane",
-    "Maintainer Name": "Jan Sebastian Dittrich",
-    "Company": "Individual",
-    "GitHub Name": "jan-di",
     "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
   },
@@ -1967,15 +1958,6 @@
     "Maintainer Name": "JM Fernández",
     "Company": "Individual",
     "GitHub Name": "fernandezcuesta",
-    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Crossplane",
-    "Maintainer Name": "Jon Graca",
-    "Company": "Liberty Mutual Insurance Company",
-    "GitHub Name": "jograca",
     "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
   },
@@ -2111,15 +2093,6 @@
     "Maintainer Name": "Maximilian Techritz",
     "Company": "SAP SE",
     "GitHub Name": "maximiliantech",
-    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Crossplane",
-    "Maintainer Name": "",
-    "Company": "",
-    "GitHub Name": "mbbush",
     "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
   },
@@ -2955,7 +2928,7 @@
     "Lifecycle": "Graduated",
     "Project": "Envoy",
     "Maintainer Name": "aaron choo",
-    "Company": "Individual",
+    "Company": "Bloomberg L.P.",
     "GitHub Name": "aabchoo",
     "maintainers.yaml": "https://github.com/envoyproxy/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-envoy-maintainers@lists.cncf.io"
@@ -12703,16 +12676,16 @@
     "Project": "Armada",
     "Maintainer Name": "",
     "Company": "",
-    "GitHub Name": "JamesMurkin",
+    "GitHub Name": "j-popps",
     "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
   },
   {
     "Lifecycle": "Sandbox",
     "Project": "Armada",
-    "Maintainer Name": "John Popplewell",
-    "Company": "Individual",
-    "GitHub Name": "j8169",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "JamesMurkin",
     "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
   },
@@ -15149,8 +15122,8 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "gVisor",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "Shailend Chand",
+    "Company": "Individual",
     "GitHub Name": "shailend-g",
     "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
@@ -21737,15 +21710,6 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Praxis",
-    "Maintainer Name": "Alex Snaps",
-    "Company": "Individual",
-    "GitHub Name": "alexsnaps",
-    "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Sandbox",
-    "Project": "Praxis",
     "Maintainer Name": "Aslak Knutsen",
     "Company": "Individual",
     "GitHub Name": "aslakknutsen",
@@ -21764,6 +21728,15 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Praxis",
+    "Maintainer Name": "Craig Brookes",
+    "Company": "Red Hat LLC",
+    "GitHub Name": "maleck13",
+    "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Praxis",
     "Maintainer Name": "David Simmons",
     "Company": "Red Hat",
     "GitHub Name": "davidgs",
@@ -21776,6 +21749,24 @@
     "Maintainer Name": "Frederico Araujo",
     "Company": "IBM Research",
     "GitHub Name": "araujof",
+    "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Praxis",
+    "Maintainer Name": "Guilherme Cassolato",
+    "Company": "Red Hat LLC",
+    "GitHub Name": "guicassolato",
+    "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Praxis",
+    "Maintainer Name": "Ricardo Pchevuzinske Katz",
+    "Company": "Red Hat",
+    "GitHub Name": "rikatz",
     "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
   },
