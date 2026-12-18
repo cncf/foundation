@@ -205,11 +205,18 @@ jobs:
                   raise SystemExit("Generated JSON does not match the converted records")
           PY
 
+      - name: Mint GitHub App token
+        id: pr_bot_token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          app-id: ${{ vars.PR_BOT_APP_ID }}
+          private-key: ${{ secrets.PR_BOT_PRIVATE_KEY }}
+
       - name: Create or update PR
         id: cpr
         uses: peter-evans/create-pull-request@v6
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ steps.pr_bot_token.outputs.token }}
           branch: bot/sync-project-maintainers
           base: main
           commit-message: "chore: sync project maintainer roster"
@@ -227,7 +234,7 @@ jobs:
       - name: Enable auto-merge
         if: steps.cpr.outputs.pull-request-number != ''
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.pr_bot_token.outputs.token }}
         run: |
           gh pr merge --auto --squash "${{ steps.cpr.outputs.pull-request-number }}" \
             || echo "::warning::auto-merge not enabled; ensure repo settings allow auto-merge and Actions can create/approve PRs"
