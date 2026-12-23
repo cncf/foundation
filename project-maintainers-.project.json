@@ -4476,7 +4476,7 @@
     "Lifecycle": "Graduated",
     "Project": "Jaeger",
     "Maintainer Name": "Joseph Elliott",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "joe-elliott",
     "maintainers.yaml": "https://github.com/jaegertracing/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-jaeger-maintainers@lists.cncf.io"
@@ -6807,7 +6807,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Alex Boten",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "codeboten",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -6825,7 +6825,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Amy Super",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "amy-super",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -7347,7 +7347,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Imma Valls",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "immavalls",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -7365,7 +7365,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Jack Berg",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "jack-berg",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -7428,7 +7428,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Jay DeLuca",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "jaydeluca",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -7671,7 +7671,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Martin Costello",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "martincostello",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -7689,7 +7689,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Marylia Gutierrez",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "maryliag",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -8031,7 +8031,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Tiffany Hrabusa",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "tiffany76",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -8094,7 +8094,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Tyler Helmuth",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "TylerHelmuth",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -8202,7 +8202,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Yoshi Yamaguchi",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "ymotongpoo",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
@@ -10589,6 +10589,15 @@
     "Maintainer Name": "Amrutha Harikumar",
     "Company": "Individual",
     "GitHub Name": "amrcoder",
+    "maintainers.yaml": "https://github.com/open-cluster-management-io/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-ocm-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "Open Cluster Management",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "annelaucg",
     "maintainers.yaml": "https://github.com/open-cluster-management-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-ocm-maintainers@lists.cncf.io"
   },
@@ -16869,7 +16878,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Kepler",
     "Maintainer Name": "Leonor Oliveira",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "leonorfmartins",
     "maintainers.yaml": "https://github.com/sustainable-computing-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kepler-maintainers@lists.cncf.io"
@@ -16887,7 +16896,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Kepler",
     "Maintainer Name": "Niki Manoledaki",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "nikimanoledaki",
     "maintainers.yaml": "https://github.com/sustainable-computing-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kepler-maintainers@lists.cncf.io"
@@ -20442,7 +20451,7 @@
     "Lifecycle": "Sandbox",
     "Project": "OpenGitOps",
     "Maintainer Name": "Niki Manoledaki",
-    "Company": "Raintank, Inc. – Grafana Labs",
+    "Company": "Grafana Labs, Inc. dba Raintank",
     "GitHub Name": "nikimanoledaki",
     "maintainers.yaml": "https://github.com/open-gitops/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opengitops-maintainers@lists.cncf.io"
