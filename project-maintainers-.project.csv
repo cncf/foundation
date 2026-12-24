@@ -1,5 +1,7 @@
 Lifecycle,Project,Maintainer Name,Company,GitHub Name,maintainers.yaml,Mailing List
-Graduated,Argo,Aditya Raj,Individual,adityaraj178,https://github.com/argoproj/.project/blob/main/maintainers.yaml,cncf-argo-maintainers@lists.cncf.io
+Graduated,Argo,,,aali309,https://github.com/argoproj/.project/blob/main/maintainers.yaml,cncf-argo-maintainers@lists.cncf.io
+,,Aditya Raj,Individual,adityaraj178,,
+,,Afzal Ansari,"Akuity, Inc.",afzal442,,
 ,,Alan Clucas,Pipekit Inc,Joibel,,
 ,,Alex Collins,"Intuit, Inc.",alexec,,
 ,,Alex Eftimie,Individual,alexef,,
@@ -1267,6 +1269,7 @@ Incubating,OpenFGA,[[unknown]] [[unknown]],Individual,vic-dev,https://github.com
 ,,Saad Hussain,Individual,saad-h1,,
 ,,Sergiu Ghitea,Individual,sergiught,,
 ,,Shashwat Agrawal,Individual,cluelessno1,,
+,,Sibiraj Subashchandran,Individual,sibiraj-s,,
 ,,Siddhant Khare,Okta Inc.,Siddhant-K-code,,
 ,,Steve Hobbs,Individual,stevehobbsdev,,
 ,,Talent Zeng,Okta Inc.,ttrzeng,,
@@ -1407,10 +1410,9 @@ Sandbox,Agones,Ivy Gooch,Google LLC,igooch,https://github.com/agones-dev/.projec
 Sandbox,AI Runway,Robbie Cronin,Microsoft,robert-cronin,https://github.com/ai-runway/.project/blob/main/maintainers.yaml,cncf-ai-runway-maintainers@lists.cncf.io
 ,,Sertaç Özercan,Microsoft Corporation,sozercan,,
 ,,Suraj Deshmukh,Microsoft,surajssd,,
-Sandbox,Akri,Gaurav Gahlot,IONOS SE,gauravgahlot,https://github.com/project-akri/.project/blob/main/maintainers.yaml,cncf-akri-maintainers@lists.cncf.io
-,,Lior Lustgarten,Individual,lilustga,,
+Sandbox,Akri,,,abhipsaMisra,https://github.com/project-akri/.project/blob/main/maintainers.yaml,cncf-akri-maintainers@lists.cncf.io
 ,,Marcel Bindseil,Microsoft,bindsi,,
-,,Yu Jin Kim,Microsoft Corporation,yujinkim-msft,,
+,,,,varunpuranik,,
 Sandbox,Antrea,Antonin Bas,"Barefoot Networks, Inc.",antoninbas,https://github.com/antrea-io/.project/blob/main/maintainers.yaml,cncf-antrea-maintainers@lists.cncf.io
 ,,Jianjun Shen,VMware LLC,jianjuns,,
 ,,Quan Tian,VMware LLC,tnqn,,
@@ -2308,7 +2310,6 @@ Sandbox,ORAS (OCI Registry as Storage),Akash Singhal,Individual,akashsinghal,htt
 ,,Flavio Castelli,SUSE LLC,flavio,,
 ,,Matthew Fisher,Fermyon Technologies,bacongobbler,,
 ,,Sajay Antony,Microsoft Corporation,sajayantony,,
-,,Samson Amaugo,Microsoft Corporation,sammychinedu2ky,,
 ,,Shiwei Zhang,Microsoft,shizhMSFT,,
 ,,Sylvia Lei,,Wwwsylvia,,
 ,,Tanvir Tian,Individual,TanvirTian,,
