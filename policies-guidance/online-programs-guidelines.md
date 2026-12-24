@@ -20,7 +20,7 @@ Members
 * Silver members are eligible for 2 on-demand webinars per year.
 * End user supporter members cannot hold a webinar.
 * CNCF Member webinars will have “member webinar” in the YouTube description.
-* All livestreams and webinars (live or on-demand) make it to a YouTube playlist on the [CNCF YouTube channel](https://www.youtube.com/@cncf).
+* CNCF publishes livestream and webinar recordings in its [Online Programs playlist](https://www.youtube.com/playlist?list=PLj6h78yzYM2Mh0PGvD6jcn_MSNlvg4cWn).
 
 Projects
 * Graduated and incubating projects can participate in our online programs via livestream. These livestreams can demonstrate release features and details or provide a project update. 
@@ -51,7 +51,7 @@ Live webinars and Cloud Native Live livestreams use a [60-minute booking slot](h
 
 ## Online Programs content guidelines ##
 * Webinar topics should be comparable to what would be accepted in a KubeCon + CloudNativeCon talk.
-* Webinars and Youtube playlist submissions are great for overviews, 101s, best practices, or other content that you want to present in a specific structure
+* Webinars are great for overviews, 101s, best practices, or other content that you want to present in a specific structure
 * Livestreams are best for interactive content like experimenting with new features or building something from scratch with mistakes along the way 
 * Any platforms, tools, or technologies you are describing must be open source.
 * Online programs are not limited to English language only. If you would like to submit an online program to be presented in another language, please submit all information in the booking tool in the language it will be presented in (does not need to be translated to English). The title of the program is the only item that needs to be in dual languages. Both translations will appear on our sites. 
