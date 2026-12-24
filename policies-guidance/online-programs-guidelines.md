@@ -33,12 +33,13 @@ Ambassadors
 
 ## Online programs type definitions ##
 
+Live webinars and Cloud Native Live livestreams use a [60-minute booking slot](https://calendly.com/cncfonlineprograms/members-live) that includes a 15-minute soundcheck.
+
 * Live webinars
 	* Only offered to Gold and Platinum members
-	* Day of webinar - 15 minute soundcheck
 	* Premiere date - Tuesdays or Wednesdays at 10am PT
 * On-demand webinars
-	* Members submit their own pre-recorded content and it will be assigned a publish date based on the editorial calendar. Content cannot be from previous KubeCon + CloudNativeCons.
+	* Members submit a 60-minute recording. CNCF assigns a publish date based on the editorial calendar. Content cannot be from previous KubeCon + CloudNativeCons.
 	* Premiere date - Thursdays
 * Livestream option 
 	* Streaming from Restream and will broadcast to YouTubeLive and LinkedIn Live - recordings uploaded to CNCF YouTube channel under Online Programs playlist
