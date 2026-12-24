@@ -2,9 +2,27 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Argo",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "aali309",
+    "maintainers.yaml": "https://github.com/argoproj/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-argo-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Argo",
     "Maintainer Name": "Aditya Raj",
     "Company": "Individual",
     "GitHub Name": "adityaraj178",
+    "maintainers.yaml": "https://github.com/argoproj/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-argo-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Argo",
+    "Maintainer Name": "Afzal Ansari",
+    "Company": "Akuity, Inc.",
+    "GitHub Name": "afzal442",
     "maintainers.yaml": "https://github.com/argoproj/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-argo-maintainers@lists.cncf.io"
   },
@@ -11414,6 +11432,15 @@
   {
     "Lifecycle": "Incubating",
     "Project": "OpenFGA",
+    "Maintainer Name": "Sibiraj Subashchandran",
+    "Company": "Individual",
+    "GitHub Name": "sibiraj-s",
+    "maintainers.yaml": "https://github.com/openfga/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-OpenFGA-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFGA",
     "Maintainer Name": "Siddhant Khare",
     "Company": "Okta Inc.",
     "GitHub Name": "Siddhant-K-code",
@@ -12674,18 +12701,9 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Akri",
-    "Maintainer Name": "Gaurav Gahlot",
-    "Company": "IONOS SE",
-    "GitHub Name": "gauravgahlot",
-    "maintainers.yaml": "https://github.com/project-akri/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-akri-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Sandbox",
-    "Project": "Akri",
-    "Maintainer Name": "Lior Lustgarten",
-    "Company": "Individual",
-    "GitHub Name": "lilustga",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "abhipsaMisra",
     "maintainers.yaml": "https://github.com/project-akri/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-akri-maintainers@lists.cncf.io"
   },
@@ -12701,9 +12719,9 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Akri",
-    "Maintainer Name": "Yu Jin Kim",
-    "Company": "Microsoft Corporation",
-    "GitHub Name": "yujinkim-msft",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "varunpuranik",
     "maintainers.yaml": "https://github.com/project-akri/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-akri-maintainers@lists.cncf.io"
   },
@@ -20777,15 +20795,6 @@
     "Maintainer Name": "Sajay Antony",
     "Company": "Microsoft Corporation",
     "GitHub Name": "sajayantony",
-    "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Sandbox",
-    "Project": "ORAS (OCI Registry as Storage)",
-    "Maintainer Name": "Samson Amaugo",
-    "Company": "Microsoft Corporation",
-    "GitHub Name": "sammychinedu2ky",
     "maintainers.yaml": "https://github.com/oras-project/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-oras-maintainers@lists.cncf.io"
   },
