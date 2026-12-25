@@ -6572,6 +6572,15 @@
   {
     "Lifecycle": "Graduated",
     "Project": "NATS",
+    "Maintainer Name": "Maurice van",
+    "Company": "Individual",
+    "GitHub Name": "MauriceVanVeen",
+    "maintainers.yaml": "https://github.com/nats-io/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-nats-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "NATS",
     "Maintainer Name": "Michael Ries",
     "Company": "Individual",
     "GitHub Name": "mmmries",
@@ -6629,6 +6638,15 @@
     "Maintainer Name": "R.I. Pienaar",
     "Company": "Synadia Communications",
     "GitHub Name": "ripienaar",
+    "maintainers.yaml": "https://github.com/nats-io/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-nats-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "NATS",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "sciascid",
     "maintainers.yaml": "https://github.com/nats-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-nats-maintainers@lists.cncf.io"
   },
@@ -7266,7 +7284,7 @@
     "Lifecycle": "Graduated",
     "Project": "OpenTelemetry",
     "Maintainer Name": "Evan Bradley",
-    "Company": "Individual",
+    "Company": "Dynatrace LLC",
     "GitHub Name": "evan-bradley",
     "maintainers.yaml": "https://github.com/open-telemetry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-opentelemetry-maintainers@lists.cncf.io"
