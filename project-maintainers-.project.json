@@ -327,7 +327,7 @@
     "Lifecycle": "Graduated",
     "Project": "Argo",
     "Maintainer Name": "Linghao Su",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "linghaoSu",
     "maintainers.yaml": "https://github.com/argoproj/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-argo-maintainers@lists.cncf.io"
@@ -4224,7 +4224,7 @@
     "Lifecycle": "Graduated",
     "Project": "Istio",
     "Maintainer Name": "Kebe Liu",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "kebe7jun",
     "maintainers.yaml": "https://github.com/istio/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-istio-maintainers@lists.cncf.io"
@@ -4260,7 +4260,7 @@
     "Lifecycle": "Graduated",
     "Project": "Istio",
     "Maintainer Name": "LI XIN",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "my-git9",
     "maintainers.yaml": "https://github.com/istio/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-istio-maintainers@lists.cncf.io"
@@ -4287,7 +4287,7 @@
     "Lifecycle": "Graduated",
     "Project": "Istio",
     "Maintainer Name": "Michael Yao",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "windsonsea",
     "maintainers.yaml": "https://github.com/istio/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-istio-maintainers@lists.cncf.io"
@@ -4755,7 +4755,7 @@
     "Lifecycle": "Graduated",
     "Project": "KubeEdge",
     "Maintainer Name": "Hongbing Zhang",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "HongbingZhang",
     "maintainers.yaml": "https://github.com/kubeedge/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kubeedge-maintainers@lists.cncf.io"
@@ -4773,7 +4773,7 @@
     "Lifecycle": "Graduated",
     "Project": "KubeEdge",
     "Maintainer Name": "jiawei liu",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "JiaweiGithub",
     "maintainers.yaml": "https://github.com/kubeedge/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kubeedge-maintainers@lists.cncf.io"
@@ -6572,7 +6572,7 @@
   {
     "Lifecycle": "Graduated",
     "Project": "NATS",
-    "Maintainer Name": "Maurice van",
+    "Maintainer Name": "Maurice van Veen",
     "Company": "Individual",
     "GitHub Name": "MauriceVanVeen",
     "maintainers.yaml": "https://github.com/nats-io/.project/blob/main/maintainers.yaml",
@@ -9615,7 +9615,7 @@
     "Lifecycle": "Incubating",
     "Project": "HAMi",
     "Maintainer Name": "Michael Yao",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "windsonsea",
     "maintainers.yaml": "https://github.com/Project-HAMi/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-hami-maintainers@lists.cncf.io"
@@ -14295,7 +14295,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Clusterpedia",
     "Maintainer Name": "Iceber Gu",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "Iceber",
     "maintainers.yaml": "https://github.com/clusterpedia-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-clusterpedia-maintainers@lists.cncf.io"
@@ -15699,7 +15699,7 @@
     "Lifecycle": "Sandbox",
     "Project": "HwameiStor",
     "Maintainer Name": "Fan Baofa",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "carlory",
     "maintainers.yaml": "https://github.com/hwameistor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-hwameistor-maintainers@lists.cncf.io"
@@ -15717,7 +15717,7 @@
     "Lifecycle": "Sandbox",
     "Project": "HwameiStor",
     "Maintainer Name": "Kay Yan",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "yankay",
     "maintainers.yaml": "https://github.com/hwameistor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-hwameistor-maintainers@lists.cncf.io"
@@ -15726,7 +15726,7 @@
     "Lifecycle": "Sandbox",
     "Project": "HwameiStor",
     "Maintainer Name": "Michael Yao",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "windsonsea",
     "maintainers.yaml": "https://github.com/hwameistor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-hwameistor-maintainers@lists.cncf.io"
@@ -15771,7 +15771,7 @@
     "Lifecycle": "Sandbox",
     "Project": "HwameiStor",
     "Maintainer Name": "Yuanhang Pan",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "panpan0000",
     "maintainers.yaml": "https://github.com/hwameistor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-hwameistor-maintainers@lists.cncf.io"
@@ -18201,7 +18201,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Kubean",
     "Maintainer Name": "bao guangli",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "tukwila",
     "maintainers.yaml": "https://github.com/kubean-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kubean-maintainers@lists.cncf.io"
@@ -18210,7 +18210,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Kubean",
     "Maintainer Name": "BO JIANG",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "ErikJiang",
     "maintainers.yaml": "https://github.com/kubean-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kubean-maintainers@lists.cncf.io"
@@ -18237,7 +18237,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Kubean",
     "Maintainer Name": "Kay Yan",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "yankay",
     "maintainers.yaml": "https://github.com/kubean-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kubean-maintainers@lists.cncf.io"
@@ -18255,7 +18255,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Kubean",
     "Maintainer Name": "Michael Yao",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "windsonsea",
     "maintainers.yaml": "https://github.com/kubean-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kubean-maintainers@lists.cncf.io"
@@ -18273,7 +18273,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Kubean",
     "Maintainer Name": "Yuanhang Pan",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "panpan0000",
     "maintainers.yaml": "https://github.com/kubean-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-kubean-maintainers@lists.cncf.io"
@@ -19236,7 +19236,7 @@
     "Lifecycle": "Sandbox",
     "Project": "MatrixHub",
     "Maintainer Name": "Kay Yan",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "yankay",
     "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
@@ -19263,7 +19263,7 @@
     "Lifecycle": "Sandbox",
     "Project": "MatrixHub",
     "Maintainer Name": "Samzong Lu",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "samzong",
     "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
@@ -19272,7 +19272,7 @@
     "Lifecycle": "Sandbox",
     "Project": "MatrixHub",
     "Maintainer Name": "Shiming Zhang",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "wzshiming",
     "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
@@ -19290,7 +19290,7 @@
     "Lifecycle": "Sandbox",
     "Project": "MatrixHub",
     "Maintainer Name": "xinyi Sun",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "Phil-OSophy-42",
     "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
@@ -19299,7 +19299,7 @@
     "Lifecycle": "Sandbox",
     "Project": "MatrixHub",
     "Maintainer Name": "yiting jiang",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "yitingdc",
     "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
@@ -19317,7 +19317,7 @@
     "Lifecycle": "Sandbox",
     "Project": "MatrixHub",
     "Maintainer Name": "汤 海",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "CoderTH",
     "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
@@ -19607,15 +19607,6 @@
     "Maintainer Name": "Shivay Lamba",
     "Company": "Couchbase, Inc.",
     "GitHub Name": "shivaylamba",
-    "maintainers.yaml": "https://github.com/meshery/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-meshery-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Sandbox",
-    "Project": "Meshery",
-    "Maintainer Name": "Yash Sharma",
-    "Company": "Individual",
-    "GitHub Name": "yashsharma1911",
     "maintainers.yaml": "https://github.com/meshery/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-meshery-maintainers@lists.cncf.io"
   },
@@ -22557,7 +22548,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Spiderpool",
     "Maintainer Name": "huailou zhai",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "lou-lan",
     "maintainers.yaml": "https://github.com/spidernet-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-spiderpool-maintainers@lists.cncf.io"
@@ -22566,7 +22557,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Spiderpool",
     "Maintainer Name": "Kay Yan",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "yankay",
     "maintainers.yaml": "https://github.com/spidernet-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-spiderpool-maintainers@lists.cncf.io"
@@ -22584,7 +22575,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Spiderpool",
     "Maintainer Name": "Michael Yao",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "windsonsea",
     "maintainers.yaml": "https://github.com/spidernet-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-spiderpool-maintainers@lists.cncf.io"
@@ -22620,7 +22611,7 @@
     "Lifecycle": "Sandbox",
     "Project": "Spiderpool",
     "Maintainer Name": "Yuanhang Pan",
-    "Company": "DaoCloud Network Technology Co., Ltd.",
+    "Company": "DaoCloud Technology Co., Ltd.",
     "GitHub Name": "panpan0000",
     "maintainers.yaml": "https://github.com/spidernet-io/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-spiderpool-maintainers@lists.cncf.io"
