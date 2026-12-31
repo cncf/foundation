@@ -696,7 +696,7 @@
     "Lifecycle": "Graduated",
     "Project": "cert-manager",
     "Maintainer Name": "Richard Wall",
-    "Company": "Jetstack Ltd",
+    "Company": "CloudGenix",
     "GitHub Name": "wallrj",
     "maintainers.yaml": "https://github.com/cert-manager/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-cert-manager-maintainers@lists.cncf.io"
@@ -10947,7 +10947,7 @@
     "Lifecycle": "Incubating",
     "Project": "OpenFeature",
     "Maintainer Name": "André Silva",
-    "Company": "LexisNexis",
+    "Company": "General Motors",
     "GitHub Name": "askpt",
     "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
@@ -23371,6 +23371,15 @@
     "GitHub Name": "deissnerk",
     "maintainers.yaml": "https://github.com/xregistry/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-xregistry@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Youki",
+    "Maintainer Name": "Asifur Rahaman",
+    "Company": "Individual",
+    "GitHub Name": "ARMeeru",
+    "maintainers.yaml": "https://github.com/youki-dev/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-youki-maintainers@lists.cncf.io"
   },
   {
     "Lifecycle": "Sandbox",
