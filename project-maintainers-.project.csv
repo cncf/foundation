@@ -76,7 +76,7 @@ Graduated,cert-manager,Adam Talbot,Venafi,ThatsMrTalbot,https://github.com/cert-
 ,,James Munnelly,Apple Inc.,munnerz,,
 ,,Josh van Leeuwen,Diagrid,joshvanl,,
 ,,Maël Valais,Palo Alto Networks,maelvls,,
-,,Richard Wall,Jetstack Ltd,wallrj,,
+,,Richard Wall,CloudGenix,wallrj,,
 ,,Tim Ramlot,Palo Alto Networks,inteon,,
 Graduated,Cilium,Aditi Ghag,Individual,aditighag,https://github.com/cilium/.project/blob/main/maintainers.yaml,cncf-cilium-maintainers@lists.cncf.io
 ,,Alexandre Perrin,Individual,kaworu,,
@@ -1215,7 +1215,7 @@ Incubating,OpenCost,Ajay Tripathy,Individual,AjayTripathy,https://github.com/ope
 ,,Sean Holcomb,Individual,Sean-Holcomb,,
 ,,Warwick Peatey,IBM,peatey,,
 Incubating,OpenFeature,,,ABC2015,https://github.com/open-feature/.project/blob/main/maintainers.yaml,cncf-openfeature-maintainers@lists.cncf.io
-,,André Silva,LexisNexis,askpt,,
+,,André Silva,General Motors,askpt,,
 ,,Anton Grübel,Individual,gruebel,,
 ,,Ben Rometsch,Flagsmith,dabeeeenster,,
 ,,Benjamin Evenson,Individual,benjiro,,
@@ -2596,7 +2596,8 @@ Sandbox,werf,Aleksei Igrychev,Palark GmbH,alexey-igrychev,https://github.com/wer
 ,,Radmir Khurum,Individual,reyreavman,,
 Sandbox,xRegistry,Doug Davis,Individual,duglin,https://github.com/xregistry/.project/blob/main/maintainers.yaml,cncf-xregistry@lists.cncf.io
 ,,Klaus Deissner,SAP SE,deissnerk,,
-Sandbox,Youki,Flavio Castelli,SUSE LLC,flavio,https://github.com/youki-dev/.project/blob/main/maintainers.yaml,cncf-youki-maintainers@lists.cncf.io
+Sandbox,Youki,Asifur Rahaman,Individual,ARMeeru,https://github.com/youki-dev/.project/blob/main/maintainers.yaml,cncf-youki-maintainers@lists.cncf.io
+,,Flavio Castelli,SUSE LLC,flavio,,
 ,,,,Furisto,,
 ,,Jorge Prendes,Individual,jprendes,,
 ,,lindroos hsu,Individual,tommady,,
