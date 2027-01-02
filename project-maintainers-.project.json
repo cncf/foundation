@@ -19226,6 +19226,33 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "MatrixHub",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "bailinglili",
+    "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "MatrixHub",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "fkajerry",
+    "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "MatrixHub",
+    "Maintainer Name": "Jared Tan",
+    "Company": "Daocloud Network Technology Co,. Ltd",
+    "GitHub Name": "JaredTan95",
+    "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "MatrixHub",
     "Maintainer Name": "jinye shi",
     "Company": "Individual",
     "GitHub Name": "shijinye",
@@ -19256,6 +19283,15 @@
     "Maintainer Name": "Liu Shuang",
     "Company": "Individual",
     "GitHub Name": "lemontrees123",
+    "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "MatrixHub",
+    "Maintainer Name": "minquan chen",
+    "Company": "DaoCloud Technology Co., Ltd.",
+    "GitHub Name": "Frapschen",
     "maintainers.yaml": "https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-matrixhub-maintainers@lists.cncf.io"
   },
@@ -21467,7 +21503,7 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "PipeCD",
-    "Maintainer Name": "Ngô Lê",
+    "Maintainer Name": "Ngô Lê Hoàng",
     "Company": "Individual",
     "GitHub Name": "armistcxy",
     "maintainers.yaml": "https://github.com/pipe-cd/.project/blob/main/maintainers.yaml",
@@ -23405,6 +23441,15 @@
     "Maintainer Name": "Jorge Prendes",
     "Company": "Individual",
     "GitHub Name": "jprendes",
+    "maintainers.yaml": "https://github.com/youki-dev/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-youki-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Youki",
+    "Maintainer Name": "Kazuki Obata",
+    "Company": "Individual",
+    "GitHub Name": "donkomura",
     "maintainers.yaml": "https://github.com/youki-dev/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-youki-maintainers@lists.cncf.io"
   },

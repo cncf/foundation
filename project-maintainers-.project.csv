@@ -2135,10 +2135,14 @@ Sandbox,LoxiLB,Baekgyun Jung,Individual,backguynn,https://github.com/loxilb-io/.
 ,,Dip J,Individual,TrekkieCoder,,
 ,,Inho Gog,Individual,inhogog2,,
 ,,Seokhwan Kong,Individual,UltraInstinct14,,
-Sandbox,MatrixHub,jinye shi,Individual,shijinye,https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml,cncf-matrixhub-maintainers@lists.cncf.io
+Sandbox,MatrixHub,,,bailinglili,https://github.com/matrixhub-ai/.project/blob/main/maintainers.yaml,cncf-matrixhub-maintainers@lists.cncf.io
+,,,,fkajerry,,
+,,Jared Tan,"Daocloud Network Technology Co,. Ltd",JaredTan95,,
+,,jinye shi,Individual,shijinye,,
 ,,Kay Yan,"DaoCloud Technology Co., Ltd.",yankay,,
 ,,Leo Shi,DaoCloud LLC,scydas,,
 ,,Liu Shuang,Individual,lemontrees123,,
+,,minquan chen,"DaoCloud Technology Co., Ltd.",Frapschen,,
 ,,Samzong Lu,"DaoCloud Technology Co., Ltd.",samzong,,
 ,,Shiming Zhang,"DaoCloud Technology Co., Ltd.",wzshiming,,
 ,,sSS sSS,Individual,setsunakute,,
@@ -2384,7 +2388,7 @@ Sandbox,Perses,Adrian Adrian,Individual,adrianSepiol,https://github.com/perses/.
 Sandbox,PipeCD,Eeshaan Sawant,Ascensio System SIA,eeshaanSA,https://github.com/pipe-cd/.project/blob/main/maintainers.yaml,cncf-PipeCD-maintainers@lists.cncf.io
 ,,Mohammed Firdous Araoye,PipeCD,mohammedfirdouss,,
 ,,Nghia Le Van,"CyberAgent, Inc.",nghialv,,
-,,Ngô Lê,Individual,armistcxy,,
+,,Ngô Lê Hoàng,Individual,armistcxy,,
 ,,Tetsuya Kikuchi,Individual,t-kikuc,,
 ,,TRAN CONG KHANH,"CyberAgent, Inc.",khanhtc1202,,
 ,,Yoshiki Fujikane,Individual,ffjlabo,,
@@ -2600,6 +2604,7 @@ Sandbox,Youki,Asifur Rahaman,Individual,ARMeeru,https://github.com/youki-dev/.pr
 ,,Flavio Castelli,SUSE LLC,flavio,,
 ,,,,Furisto,,
 ,,Jorge Prendes,Individual,jprendes,,
+,,Kazuki Obata,Individual,donkomura,,
 ,,lindroos hsu,Individual,tommady,,
 ,,Sascha Grunert,Red Hat LLC,saschagrunert,,
 ,,Taylor Thomas,"Akuity, Inc.",thomastaylor312,,
